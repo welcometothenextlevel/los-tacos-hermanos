@@ -326,7 +326,7 @@ html.motion .verse.landed .vl.lit{opacity:1}
 /* motion: pinned scene */
 html.motion .ana{height:calc(420vh + var(--ov));height:calc(420svh + var(--ov));margin-top:calc(-100vh - var(--ov));margin-top:calc(-100svh - var(--ov));padding:0;pointer-events:none}
 html.motion .ana__pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--navh) + 2px) 0 calc(var(--dock) + 10px)}
-html.motion .cut .ghost{visibility:hidden}
+html.motion.cv .cut .ghost{visibility:hidden}
 html.motion .ana__head .label{opacity:0;transition:opacity .3s var(--ease)}
 html.motion .ana__head .w{transform:translateY(128%);transition:transform .35s var(--ease-io)}
 html.motion .ana__head .mask{visibility:hidden;transition:visibility 0s .35s}
@@ -924,9 +924,9 @@ const dock = $('#dock'), order = $('#commander');
 const LAST = 105, WIN = 8, KEEP = 14;
 const src = i => i <= 60 ? 'seq/turn_' + String(i).padStart(3, '0') + '.webp' : 'seq/open_' + String(i - 60).padStart(3, '0') + '.webp';
 const blobs = [], state = new Uint8Array(LAST + 1);          // 0 idle, 1 loading, 2 ready, 3 failed
-const bmps = new Map(), decoding = new Set(), stills = {};   // stills: frames that already exist as <img>
+const bmps = new Map(), decoding = new Set(), stills = {};   // stills: the photos already in the page, decoded once and kept (first and last frame)
 let queue = [], active = 0, turnQueued = false, openQueued = false;
-let want = 0, drawn = -1, live = false;
+let want = 0, drawn = -1, live = false, blank = 0;
 
 function passes(lo, hi, first) {                              // even fill: stride 8, 4, 2, 1
   const out = [], seen = new Set();
@@ -982,15 +982,29 @@ function nearest(c) {
 }
 function paint() {
   const i = nearest(want);
-  if (i < 0 || i === drawn) return;
+  if (i < 0 || i === drawn || blank > 2) return;
+  if (!live && !want && i) return;                            // at the top the photo hands over to its own frame only, so nothing jumps
   ctx.drawImage(frame(i), 0, 0, 760, 760);
+  if (!live) {
+    // the photos of the page stay until the canvas really holds a picture: a browser can draw nothing and say nothing
+    // (frames are opaque, so one pixel tells; after three empty tries the page simply keeps its photos)
+    let ok = true; try { ok = ctx.getImageData(380, 380, 1, 1).data[3] > 0; } catch (e) {}
+    if (!ok) { blank++; return; }
+    live = true; root.classList.add('cv');
+  }
   drawn = i;
-  if (!live) { live = true; root.classList.add('cv'); }
   if (i >= 76) movePins(i);
   if (measured) syncCallouts();
 }
+// The photos already in the page give the first and the last frame early. They are decoded like every other frame and never
+// drawn as <img>: Safari puts nothing on a canvas from an image it has not decoded yet, and the first screen stayed empty.
 function useStill(img, ids) {
-  const ok = () => { if (img.naturalWidth) { ids.forEach(i => { stills[i] = img; }); if (motion) paint(); } };
+  const ok = () => {
+    if (!img.naturalWidth || !motion) return;
+    fetch(img.currentSrc || img.src).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(toBitmap)
+      .then(b => { ids.forEach(i => { stills[i] = b; }); if (motion) paint(); })
+      .catch(() => {});                                       // the sequence then brings these frames like any other
+  };
   if (img.complete) ok(); else img.addEventListener('load', ok, { once: true });
 }
 
@@ -1062,7 +1076,8 @@ function syncCallouts() {
   for (let n = 0; n < 4; n++) {
     const was = last.shown >> n & 1;
     // a callout needs its threshold and a painted frame on which its anchor exists; once on it only leaves by scroll
-    const on = pinned && (was ? a >= CO_AT[n] - .02 : a >= CO_AT[n] && drawn >= CO_MIN[n]);
+    // (while the canvas has not taken over, the photo of the open tacos is what is on screen: the threshold is enough)
+    const on = pinned && (was ? a >= CO_AT[n] - .02 : a >= CO_AT[n] && (!live || drawn >= CO_MIN[n]));
     if (on) mask |= 1 << n;
     if (on !== !!was) { pinEls[n].classList.toggle('on', on); coEls[n].classList.toggle('on', on); }
   }
