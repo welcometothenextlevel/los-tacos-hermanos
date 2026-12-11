@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Los Tacos Hermanos · French tacos halal à Lausanne</title>
+<meta name="description" content="French tacos grillés à la commande à Lausanne. Halal. Sur place, à emporter ou en livraison, tous les jours de 11h à 22h. 4,3 sur 5 sur Google (1&#8239;479 avis).">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317130f'/%3E%3Cpath d='M5 25 15 7M12 25 22 7M19 25 27 11M27 25 17 7M20 25 10 7M13 25 5 11' fill='none' stroke='%23f0b23e' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:title" content="Los Tacos Hermanos · French tacos halal à Lausanne">
+<meta property="og:description" content="Grillé dehors. Fondant dedans. French tacos grillés à la commande, Chemin de Renens 56C, 1004 Lausanne.">
+<meta property="og:url" content="https://welcometothenextlevel.github.io/los-tacos-hermanos/">
+<link rel="canonical" href="https://welcometothenextlevel.github.io/los-tacos-hermanos/">
+<meta property="og:image" content="https://welcometothenextlevel.github.io/los-tacos-hermanos/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(c,m){c.add('js');if(!m){c.add('motion','loading');setTimeout(function(){c.remove('loading')},2600)}addEventListener('error',function(){c.remove('motion','loading')})})(document.documentElement.classList,matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(max-height:520px)').matches)</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Los Tacos Hermanos","servesCuisine":"French tacos","telephone":"+41767789723","address":{"@type":"PostalAddress","streetAddress":"Chemin de Renens 56C","postalCode":"1004","addressLocality":"Lausanne","addressCountry":"CH"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"22:00"},"sameAs":["https://www.instagram.com/lostacoshermanos_ch/"],"url":"https://welcometothenextlevel.github.io/los-tacos-hermanos/","image":"https://welcometothenextlevel.github.io/los-tacos-hermanos/assets/og.jpg"}
+</script>
+<style>
+/* ---------- fonts ---------- */
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-202E,U+2030-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-202E,U+2030-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Josefin Sans";font-style:normal;font-weight:100 700;font-display:swap;src:url(fonts/josefin-sans.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-202E,U+2030-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* ---------- tokens ---------- */
+:root{
+  --canvas:#ffffff;--ink:#17130f;--ink-2:#5c554d;--line:#e6e1d9;--panel:#f7f4ef;
+  --red:#e2412f;--red-press:#c93523;--mustard:#f0b23e;
+  --shout:"Anton","Arial Narrow",Impact,sans-serif;
+  --speak:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --label:"Josefin Sans","Avenir Next",system-ui,sans-serif;
+  --ease:cubic-bezier(.19,1,.22,1);--ease-io:cubic-bezier(.65,0,.35,1);
+  --gutter:clamp(20px,5vw,72px);--max:1536px;
+  --navh:60px;--dock:calc(64px + env(safe-area-inset-bottom,0px));
+  /* anatomy geometry: the cut slot shows this window of the 760 frame (x .04 to .975, y .27 to .76) */
+  --k:1;--cgap:32px;--ov:45vh;
+  --cutw:min(100vw,720px);
+  --cpad:max(8px,var(--gutter) - (100vw - var(--cutw))/2);
+  --grill:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12' viewBox='0 0 18 12'%3E%3Cpath d='M0 12 9 0l9 12M0 0l9 12 9-12' fill='none' stroke='%23f0b23e' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+@media (min-width:1100px){:root{
+  --navh:76px;
+  --cutw:min(54vw,760px);
+  --labw:min(240px,(100vw - 2*var(--gutter) - var(--cutw) - 2*var(--cgap))/2);
+}}
+/* the pinned scenes bind the cut to the viewport height; the static page does not */
+html.motion{--cutw:min(100vw,720px,(100vh - 430px)*1.908)}
+@media (min-width:1100px){html.motion{--cutw:min(54vw,760px,(100vh - 400px)*1.908)}}
+@supports (height:1svh){
+  :root{--ov:45svh}
+  html.motion{--cutw:min(100vw,720px,(100svh - 430px)*1.908)}
+  @media (min-width:1100px){html.motion{--cutw:min(54vw,760px,(100svh - 400px)*1.908)}}
+}
+
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:var(--navh)}
+body{margin:0;overflow-x:hidden;overflow-x:clip;background:var(--canvas);color:var(--ink);font:400 16px/1.5 var(--speak);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit}
+::selection{background:var(--mustard);color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--mustard)}
+main:focus{outline:0;box-shadow:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:12px;z-index:100;padding:12px 16px;background:var(--ink);color:#fff;font:600 16px/1 var(--speak);transform:translateY(-200%)}
+.skip:focus{transform:none}
+[hidden]{display:none!important}
+.wrap{width:min(100% - 2*var(--gutter),var(--max));margin-inline:auto}
+.ico{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}
+.star{width:1em;height:1em;flex:none;fill:var(--mustard)}
+
+/* three voices */
+.shout{font-family:var(--shout);font-weight:400;text-transform:uppercase;letter-spacing:0}
+.label{font:400 11px/1.3 var(--label);text-transform:uppercase;letter-spacing:.18em;color:var(--ink-2)}
+.h2{font:400 clamp(48px,13vw,120px)/1 var(--shout);text-transform:uppercase}
+.lead{font-size:18px;line-height:1.5;max-width:36ch}
+@media (min-width:1100px){.label{font-size:12px}.lead{font-size:20px}}
+/* masked reveals: room for É È À Ê above and for commas below */
+.mask{display:block;overflow:hidden;padding-top:.22em;margin-top:-.22em;padding-bottom:.12em;margin-bottom:-.12em}
+.w{display:block}
+/* the narrow no-break space comes from a fallback face and is too thin: a margin widens it without adding a break point */
+.ns{letter-spacing:0;margin-right:.16em}
+.label .ns{margin-right:.3em}
+.nw{display:inline-block}
+
+/* ---------- buttons ---------- */
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:0 18px;border-radius:2px;font:600 18px/1 var(--speak);white-space:nowrap;transition:transform .25s var(--ease),color .35s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleY(0);transform-origin:50% 100%;transition:transform .45s var(--ease)}
+.btn .ico{font-size:18px;transition:transform .45s var(--ease)}
+.btn--red{background:var(--red);color:#fff}
+.btn--red::before{background:var(--red-press)}
+.btn--line{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn--line::before{background:var(--ink)}
+.btn--ink{background:var(--ink);color:#fff}
+.btn--ink::before{background:#000}
+.btn:active{transform:scale(.97)}
+.btn:active::before{transform:none}
+.btn--line:active{color:#fff}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover::before{transform:none}
+  .btn:hover .ico{transform:translate(3px,-3px)}
+  .btn--line:hover{color:#fff}
+}
+
+/* ---------- loader (first state of the hero; exists only with JS) ---------- */
+.loader{display:none}
+html.js .loader{display:block;position:fixed;inset:0;z-index:45;background:#fff;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .6s var(--ease-io) .15s,visibility 0s .8s}
+html.js.loading .loader{opacity:1;visibility:visible;transition:none}
+.loader svg{position:absolute;left:50%;top:calc(50vh + 44px);top:calc(50svh + 44px);width:64px;height:26px;margin-left:-32px;fill:none;stroke:var(--mustard);stroke-width:2.4;stroke-linecap:round}
+.loader path{stroke-dasharray:24;stroke-dashoffset:24}
+html.js.loading .loader path{animation:draw .5s var(--ease-io) forwards;animation-delay:calc(var(--i)*70ms + 80ms)}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;left:0;right:0;top:0;z-index:50;height:var(--navh);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gutter)}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff;border-bottom:1px solid var(--line);opacity:0;transition:opacity .35s var(--ease)}
+.nav.is-solid::before{opacity:1}
+html:not(.js) .nav{position:absolute}
+.nav__logo{display:block;transform-origin:50% 50%;transition:transform .9s var(--ease-io)}
+.nav__logo img{height:44px;width:auto}
+.nav__r{display:flex;align-items:center;gap:14px;transition:opacity .5s var(--ease) .3s}
+.chip{display:inline-flex;align-items:center;height:28px;padding:.18em 12px 0;border:1px solid var(--ink);border-radius:2px;font:400 11px/1 var(--label);text-transform:uppercase;letter-spacing:.18em;color:var(--ink)}
+.nav__cta{display:none}
+/* nav links, menu button and menu sheet are shared with assets/site.css: change one, change the other */
+.nav__links{display:none}
+.burger{display:inline-flex;align-items:center;gap:10px;height:44px;margin-right:-6px;padding:0 6px;border:0;background:none;cursor:pointer;font:400 11px/1 var(--label);text-transform:uppercase;letter-spacing:.18em;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.burger__t{min-width:4.9em;padding-top:.2em;text-align:right}
+.burger__i{position:relative;width:22px;height:11px;flex:none}
+.burger__i i{position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform .5s var(--ease)}
+.burger__i i:first-child{top:0}
+.burger__i i:last-child{bottom:0}
+html.menu-open .burger__i i:first-child{transform:translateY(4.75px) rotate(45deg)}
+html.menu-open .burger__i i:last-child{transform:translateY(-4.75px) rotate(-45deg)}
+html:not(.js) .burger{display:none}
+@media (max-width:359px){.burger__t{display:none}}
+html.js.loading .nav__logo{transform:translate(calc(50vw - var(--gutter) - 50%),calc(50vh - var(--navh)/2 - 12px)) scale(1.9);transition:none}
+html.js.loading .nav__r{opacity:0;transition:none}
+@media (min-width:1100px){
+  .nav__logo img{height:50px}
+  .burger{display:none}
+  .nav__links{display:flex;align-items:center;gap:30px;margin-right:12px}
+  .nav__links a{position:relative;padding:1em 0 .75em;font:400 12px/1 var(--label);text-transform:uppercase;letter-spacing:.18em;color:var(--ink)}
+  .nav__links a::after{content:"";position:absolute;left:0;right:.18em;bottom:.3em;height:1px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .5s var(--ease)}
+  /* the nav button stays folded while the hero's own buttons are on screen, so the links sit next to the Halal chip */
+  .nav__cta{display:inline-flex;min-height:44px;max-width:0;padding:0;margin-left:-14px;opacity:0;visibility:hidden;transition:max-width .6s var(--ease),padding .6s var(--ease),margin .6s var(--ease),opacity .4s var(--ease),visibility 0s .6s}
+  html:not(.js) .nav__cta,.nav.has-cta .nav__cta{max-width:200px;padding:0 16px;margin-left:0;opacity:1;visibility:visible;transition-delay:0s}
+  .nav__r .chip{order:2}
+}
+@media (min-width:1100px) and (hover:hover){.nav__links a:hover::after{transform:none;transform-origin:0 50%}}
+
+/* ---------- menu sheet (below 1100px) ---------- */
+.menu{position:fixed;inset:0;z-index:48;display:flex;flex-direction:column;padding:calc(var(--navh) + 18px) var(--gutter) calc(20px + env(safe-area-inset-bottom,0px));background:#fff;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;clip-path:inset(0 0 100% 0);transition:clip-path .6s var(--ease-io),visibility 0s .6s}
+html.menu-open .menu{visibility:visible;clip-path:inset(0);transition:clip-path .75s var(--ease)}
+html.menu-open{overflow:hidden}
+html:not(.js) .menu{display:none}
+.menu__list{display:grid;gap:2px}
+.menu__list a{display:grid;grid-template-columns:34px 1fr;align-items:baseline;column-gap:6px;padding:5px 0}
+.menu__n{font:400 clamp(56px,19vw,120px)/1 var(--shout);text-transform:uppercase}
+.menu__list a[aria-current] .label{color:var(--ink)}
+.menu__list a[aria-current] .label::after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;background:var(--mustard);transform:rotate(45deg);border-radius:1px}
+html.motion .menu__list .mask>.w{transform:translateY(128%);transition:transform .35s var(--ease-io)}
+html.motion.menu-open .menu__list .mask>.w{transform:none;transition:transform 1s var(--ease);transition-delay:calc(var(--i,0)*70ms + 140ms)}
+.menu__foot{margin-top:auto;padding-top:30px;display:grid;gap:14px}
+.menu__order{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.menu__order .btn{min-height:52px}
+.menu__meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin-top:2px}
+.menu__meta a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
+html.motion .menu__foot{opacity:0;transform:translateY(14px);transition:opacity .25s,transform .25s}
+html.motion.menu-open .menu__foot{opacity:1;transform:none;transition:opacity .7s var(--ease) .38s,transform .9s var(--ease) .38s}
+@media (min-width:1100px){.menu{display:none}}
+
+/* ---------- stage: one fixed canvas below the content ---------- */
+#stage{display:none}
+html.motion #stage{display:block;position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none;visibility:hidden}
+html.motion.cv #stage{visibility:visible}
+html.motion.cv #stage.off{visibility:hidden}
+.rig{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.rig canvas{display:block;width:100%;height:100%}
+.cutline{position:absolute;left:52.8%;top:25%;width:calc(2px*var(--k));height:46%;background:var(--red);border-radius:2px;transform-origin:50% 0;transform:rotate(-18deg) scaleY(0);opacity:0}
+.rig.cut .cutline{animation:cut .8s var(--ease) both}
+@keyframes cut{0%{opacity:1;transform:rotate(-18deg) scaleY(0)}30%{opacity:1;transform:rotate(-18deg) scaleY(1)}55%{opacity:1;transform:rotate(-18deg) scaleY(1)}100%{opacity:0;transform:rotate(-18deg) scaleY(1)}}
+
+/* slots: an empty box per scene; .ghost is the 760 frame fitted so a window of it (the food) is contained in the slot */
+.slot{position:relative;display:block;container-type:size}
+.ghost{position:absolute;left:50%;top:50%;max-width:none;aspect-ratio:1;height:auto;
+  width:min(118vw,100vh);width:min(calc(100cqw/var(--ww)),calc(100cqh/var(--wh)));
+  transform:translate(calc(var(--cx)*-100%),calc(var(--cy)*-100%))}
+.slot--closed{--ww:.85;--wh:.576;--cx:.535;--cy:.542}
+.slot--open{--ww:.935;--wh:.49;--cx:.5075;--cy:.515}
+
+main>section,.mq{position:relative;z-index:2}
+
+/* ---------- hero ---------- */
+.hero{display:flex;flex-direction:column;height:min(100vh,200vw);height:min(100svh,200vw);min-height:540px;padding:calc(var(--navh) + 14px) var(--gutter) 14px;--hfade:1;--hs:0px}
+.hero__h{flex:1;min-height:0;display:flex;flex-direction:column;font:400 16px/1 var(--shout);text-transform:uppercase}
+.hero__l{display:block;white-space:nowrap;line-height:.95;position:relative;z-index:1}
+.hero__l1{font-size:min(calc((100vw - 2*var(--gutter))/5.71),11vh);font-size:min(calc((100vw - 2*var(--gutter))/5.71),11svh)}
+.hero__l2{font-size:min(calc((100vw - 2*var(--gutter))/6.59),9.6vh);font-size:min(calc((100vw - 2*var(--gutter))/6.59),9.6svh)}
+.hero__slot{flex:1;min-height:110px;margin:4px calc(-1*var(--gutter))}
+html.motion.cv .hero .ghost{visibility:hidden}
+/* everything below the tacos lets go together on the first scroll: it lags, fades, and is gone before anything can cross the tacos */
+.hero__l2,.hero__foot{opacity:calc(var(--hfade)*var(--hfade));transform:translate3d(0,calc((1 - var(--hfade))*var(--hs)),0)}
+.hero__foot{position:relative;z-index:1}
+.hero.is-gone .hero__foot{visibility:hidden}
+.hero__sub{margin-top:10px;font-size:16px;line-height:1.4;text-wrap:balance}
+.hero__cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.trust{display:flex;align-items:center;gap:.6em;min-height:44px;margin-top:2px;color:var(--ink)}
+.trust .star{font-size:13px;margin-top:-.2em}
+.trust span{padding-top:.2em;border-bottom:1px solid transparent;transition:border-color .3s}
+@media (hover:hover){.trust:hover span{border-color:var(--ink)}}
+@media (max-height:700px) and (max-width:1099px){.hero__sub{display:none}}
+@media (max-height:580px) and (max-width:1099px){.trust{display:none}.hero{padding-bottom:10px}}
+@media (max-height:520px) and (max-width:1099px){.hero{height:auto;min-height:0;padding-top:calc(var(--navh) + 4px)}.hero__slot{flex:none;height:42vh;min-height:150px}}
+@media (min-width:1100px){
+  .hero{display:block;height:100vh;height:100svh;min-height:600px;padding:calc(var(--navh) + 12px) var(--gutter) 36px;--hf:min(8.4vw,17vh)}
+  .hero__h{height:100%}
+  .hero__l1,.hero__l2{font-size:var(--hf)}
+  .hero__l2{align-self:flex-end}
+  .hero__slot{margin:1.5vh 0}
+  .hero__foot{position:absolute;left:var(--gutter);bottom:36px;width:min(420px,calc(100% - 2*var(--gutter) - 6.9*var(--hf)))}
+  .hero__sub{font-size:17px;margin:0}
+  .hero__cta{margin-top:18px}
+  .trust{margin-top:6px;margin-bottom:-12px}
+}
+/* hero entrance, released when the loader lets go */
+html.js .hero .w{transition:transform 1.1s var(--ease)}
+html.js .hero__l2 .w{transition-delay:.12s}
+html.js .hero__foot>*{transition:opacity .8s var(--ease) .35s,transform .9s var(--ease) .35s}
+html.js .hero__foot>:nth-child(2){transition-delay:.45s}
+html.js .hero__foot>:nth-child(3){transition-delay:.55s}
+html.js.loading .hero .w{transform:translateY(128%);transition:none}
+html.js.loading .hero__foot>*{opacity:0;transform:translateY(14px);transition:none}
+
+/* ---------- marquee ribbon ---------- */
+.mq{background:var(--ink);color:#fff;overflow:hidden;height:44px;display:flex;align-items:center}
+.mq__in{display:flex;flex:none;will-change:transform}
+.mq__set{display:flex;flex:none}
+.mq__set li{display:flex;align-items:center;font:400 11px/1 var(--label);text-transform:uppercase;letter-spacing:.18em;white-space:nowrap;padding-top:.2em}
+.mq__set li::after{content:"";width:4px;height:4px;border-radius:50%;background:#fff;opacity:.55;margin:-.2em 22px 0}
+html.motion .mq.run .mq__in{animation:mq 48s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (min-width:1100px){.mq{height:48px}.mq__set li{font-size:12px}.mq__set li::after{margin-inline:30px}}
+
+/* ---------- manifesto ---------- */
+.man__pin{padding:72px var(--gutter)}
+.man .slot{display:none}
+.verse{font:400 clamp(30px,min(9.2vw,5.4vh),56px)/1.18 var(--shout);font-size:clamp(30px,min(9.2vw,5.4svh),56px);text-transform:uppercase}
+.vl{display:block;transition:opacity .5s var(--ease)}
+html.motion .man{height:310vh;height:310svh}
+html.motion .man__pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;padding:calc(var(--navh) + 4px) var(--gutter) calc(var(--dock) + 14px)}
+html.motion .man .slot{display:block;flex:1;min-height:120px;margin:0 0 14px}
+html.motion .vl{opacity:0}
+html.motion .verse.landed .vl{opacity:.14}
+html.motion .verse.landed .vl.lit{opacity:1}
+@media (min-width:600px) and (max-width:1099px){.verse{font-size:min(10vw,6.2vh);font-size:min(10vw,6.2svh)}}
+@media (min-width:1100px){
+  .man__pin{padding-block:120px}
+  .verse{font-size:min(5vw,9.4vh);font-size:min(5vw,9.4svh)}
+  html.motion .man{height:320vh}
+  html.motion .man__pin{flex-direction:row;align-items:center;gap:24px;padding:var(--navh) var(--gutter) 24px}
+  html.motion .man .slot{flex:1 1 50%;align-self:stretch;margin:6vh 0}
+  html.motion .verse{flex:1 1 50%;padding-left:4vw}
+}
+
+/* ---------- anatomy ---------- */
+.ana{padding:72px 0 80px}
+.ana__grid{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"head head" "l1 l2" "cut cut" "l4 l3";width:var(--cutw);margin-inline:auto}
+.ana__head{grid-area:head;padding:0 var(--cpad) 14px}
+.ana__head .h2{font-size:clamp(44px,12.4vw,72px);margin-top:.3em}
+.cos{display:contents}
+.co{padding-inline:var(--cpad) 8px;transition:opacity .3s var(--ease)}
+.co--1{grid-area:l1;align-self:end;padding-bottom:12px}
+.co--2{grid-area:l2;align-self:end;padding-bottom:12px;padding-inline:8px var(--cpad)}
+.co--3{grid-area:l3;padding-top:12px;padding-inline:8px var(--cpad)}
+.co--4{grid-area:l4;padding-top:12px}
+.co__n{display:block;color:var(--ink-2)}
+.co__t{font:600 17px/1.2 var(--speak);margin-top:5px}
+.co__d{font-size:14px;line-height:1.35;color:var(--ink-2);margin-top:3px;text-wrap:balance}
+.cut{grid-area:cut;aspect-ratio:1.908}
+.cut .ghost{clip-path:inset(27% 2.5% 24% 4%)}
+.hint{display:none}
+/* pins: dots and leaders. In the static page they sit in the cut slot; with motion they are moved into the rig and ride the canvas transform */
+.pins{position:absolute;inset:0;pointer-events:none}
+.rig>.pins{inset:auto;left:4%;top:27%;width:93.5%;height:49%}
+.pin{position:absolute;inset:0;transition:opacity .25s var(--ease)}
+.pin__v{position:absolute;left:var(--x);width:calc(1px*var(--k));margin-left:calc(-.5px*var(--k));background:var(--ink);box-shadow:0 0 0 calc(1px*var(--k)) rgba(255,255,255,.8)}
+.pin--t .pin__v{top:0;height:var(--y);transform-origin:50% 100%}
+.pin--b .pin__v{top:var(--y);bottom:0;transform-origin:50% 0}
+.pin__h{position:absolute;height:calc(1px*var(--k));background:var(--ink)}
+.pin--t .pin__h{top:0}
+.pin--b .pin__h{bottom:0}
+.pin--l .pin__h{left:calc(var(--cpad)*var(--k));right:calc(50% + 8px*var(--k));transform-origin:0 50%}
+.pin--r .pin__h{left:calc(50% + 8px*var(--k));right:calc(var(--cpad)*var(--k));transform-origin:100% 50%}
+.pin__dot{position:absolute;left:var(--x);top:var(--y);width:44px;height:44px;margin:-22px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;pointer-events:auto;transform:scale(var(--k));-webkit-tap-highlight-color:transparent}
+.pin__dot::before{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--mustard);box-shadow:0 0 0 2px #fff,0 1px 5px rgba(23,19,15,.4);transition:transform .3s var(--ease)}
+.pin__dot::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border-radius:50%;border:1px solid var(--mustard);opacity:0}
+.pin__dot:focus-visible{outline:2px solid var(--ink);outline-offset:-12px;box-shadow:none}
+.pin.is-focus .pin__dot::before{transform:scale(1.5)}
+.has-focus .pin:not(.is-focus) .pin__v,.has-focus .pin:not(.is-focus) .pin__h{opacity:.3}
+.has-focus .co:not(.is-focus){opacity:.35}
+@media (max-height:620px) and (max-width:1099px){.co__d{font-size:13px}.ana__head .h2{font-size:40px}}
+@media (min-width:1100px){
+  .ana{padding-block:120px}
+  .ana__grid{grid-template-columns:var(--labw) var(--cutw) var(--labw);grid-template-areas:"l1 head l2" ". cut ." "l4 hint l3";column-gap:var(--cgap);width:auto;justify-content:center}
+  .ana__head{text-align:center;padding:0 0 28px}
+  .ana__head .h2{font-size:clamp(56px,6.4vw,104px)}
+  .co,.co--2,.co--3{padding-inline:0}
+  .co--1,.co--2{padding-bottom:14px}.co--3,.co--4{padding-top:14px}
+  .co--2,.co--3{text-align:right}
+  .co__t{font-size:22px}.co__d{font-size:15px;margin-top:5px}
+  .pin--l .pin__h{left:calc(-1*(var(--cgap) + var(--labw))*var(--k));right:calc(100% - var(--x))}
+  .pin--r .pin__h{left:var(--x);right:calc(-1*(var(--cgap) + var(--labw))*var(--k))}
+  .pin__dot::before,.pin__dot::after{width:11px;height:11px;margin:-5.5px}
+}
+/* motion: pinned scene */
+html.motion .ana{height:calc(420vh + var(--ov));height:calc(420svh + var(--ov));margin-top:calc(-100vh - var(--ov));margin-top:calc(-100svh - var(--ov));padding:0;pointer-events:none}
+html.motion .ana__pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--navh) + 2px) 0 calc(var(--dock) + 10px)}
+html.motion .cut .ghost{visibility:hidden}
+html.motion .ana__head .label{opacity:0;transition:opacity .3s var(--ease)}
+html.motion .ana__head .w{transform:translateY(128%);transition:transform .35s var(--ease-io)}
+html.motion .ana__head .mask{visibility:hidden;transition:visibility 0s .35s}
+html.motion .ana.is-on .ana__head .mask{visibility:visible;transition-delay:0s}
+html.motion .ana.is-on .ana__head .label{opacity:1;transition:opacity .6s var(--ease) .25s}
+html.motion .ana.is-on .ana__head .w{transform:none;transition:transform 1s var(--ease)}
+html.motion .ana.is-away .ana__head,html.motion .ana.is-away .ana__head .mask{visibility:hidden;transition:none}
+html.motion .hint{display:block;grid-area:4/1/5/3;align-self:start;justify-self:center;margin-top:44px;text-align:center;opacity:0;transition:opacity .4s var(--ease)}
+html.motion .hint::after{content:"";display:block;width:1px;height:26px;margin:10px auto 0;background:var(--ink);transform-origin:50% 0;animation:hint 2.4s var(--ease-io) -1s infinite}
+html.motion .ana:not(.is-on) .hint::after,html.motion .ana.is-open .hint::after{animation:none}
+@keyframes hint{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+html.motion .ana.is-on:not(.is-open) .hint{opacity:1;transition-delay:.5s}
+html.motion .co{pointer-events:auto}
+html.motion .co>*{opacity:0;transform:translateY(8px);transition:opacity .22s,transform .22s}
+html.motion .co.on>*{opacity:1;transform:none;transition:opacity .6s var(--ease) .15s,transform .7s var(--ease) .15s}
+html.motion .co.on>.co__t{transition-delay:.22s}
+html.motion .co.on>.co__d{transition-delay:.3s}
+html.motion .ana.is-leaving .co{opacity:0}
+html.motion .pin__dot{transform:scale(0);visibility:hidden;transition:transform .22s,visibility 0s .22s}
+html.motion .pin.on .pin__dot{transform:scale(var(--k));visibility:visible;transition:transform .5s var(--ease)}
+html.motion .pin.on .pin__dot::after{animation:ring .9s var(--ease) .1s both}
+@keyframes ring{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(3.4)}}
+html.motion .pin__v{transform:scaleY(0);transition:transform .2s}
+html.motion .pin.on .pin__v{transform:none;transition:transform .5s var(--ease-io) .1s}
+html.motion .pin__h{transform:scaleX(0);transition:transform .2s}
+html.motion .pin.on .pin__h{transform:none;transition:transform .6s var(--ease)}
+html.motion .pins.is-leaving .pin__v,html.motion .pins.is-leaving .pin__h{opacity:0;transition:opacity .25s}
+@media (min-width:1100px){
+  html.motion .ana{height:calc(480vh + var(--ov))}
+  html.motion .ana__pin{padding:var(--navh) 0 20px}
+  html.motion .hint{grid-area:hint;margin-top:64px}
+}
+
+/* ---------- the white sheet: everything after the tacos ---------- */
+.sheet{position:relative;z-index:3;background:#fff}
+.sheet::before,.foot::before{content:"";display:block;height:12px;background:var(--grill) 50% 0 repeat-x}
+.sheet::before{border-top:1px solid var(--line);padding-top:0;background-position:50% 5px;height:22px}
+.sec{padding-block:88px 72px}
+@media (min-width:1100px){.sec{padding-block:160px 130px}}
+
+/* reveals (motion only; without it nothing is hidden) */
+html.motion [data-rv] .rv{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+html.motion [data-rv].in .rv{opacity:1;transform:none}
+html.motion [data-rv] .mask>.w{transform:translateY(128%);transition:transform 1.1s var(--ease)}
+html.motion [data-rv].in .mask>.w{transform:none}
+html.motion [data-rv].done .rv{transition-delay:0s}
+
+/* ---------- sizes ---------- */
+.sz__head .h2{margin-top:14px}
+.sz__head .lead{margin-top:20px}
+.sz__list{margin-top:44px;border-bottom:1px solid var(--ink)}
+.sz__row{display:grid;grid-template-columns:34px 1fr auto;align-items:baseline;column-gap:6px;padding:14px 0 10px;border-top:1px solid var(--ink)}
+.sz__name{font:400 var(--fs)/.95 var(--shout);text-transform:uppercase;padding-top:.08em}
+.sz__meta{display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-size:16px;line-height:1.2;text-align:right}
+.sz__marks{display:flex;gap:5px}
+.mk{width:11px;height:11px;background:var(--mustard);transform:rotate(45deg);border-radius:1px}
+.sz__kg{display:inline-block;padding:.55em .75em .35em;box-shadow:inset 0 0 0 1px var(--ink);color:var(--ink);border-radius:2px;font:400 11px/1 var(--label);letter-spacing:.18em;text-transform:uppercase}
+.sz__also{margin-top:22px}
+.sz__more{margin-top:18px}
+html.motion [data-rv] .mk{transform:rotate(45deg) scale(0);transition:transform .6s var(--ease);transition-delay:calc(var(--i,0)*80ms + 350ms + var(--m,0)*110ms)}
+html.motion [data-rv].in .mk{transform:rotate(45deg)}
+@media (min-width:1100px){
+  .sz .wrap{display:grid;grid-template-columns:5fr 7fr;column-gap:64px;align-items:start}
+  .sz__head{position:sticky;top:calc(var(--navh) + 40px)}
+  .sz__head .h2{font-size:clamp(72px,7.4vw,124px)}
+  .sz__list{margin-top:0}
+  .sz__row{grid-template-columns:56px 1fr auto;padding:22px 0 14px}
+  .sz__name{font-size:calc(var(--fs)*1.75)}
+  .sz__meta{font-size:18px}
+  .mk{width:13px;height:13px}
+  .sz__also,.sz__more{grid-column:2}
+}
+
+/* ---------- signatures ---------- */
+.sig__top{display:flex;justify-content:space-between;align-items:baseline}
+.sig .h2{margin-top:14px}
+.rec{display:flex;gap:12px;margin-top:32px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter);padding-inline:var(--gutter);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rec::-webkit-scrollbar{display:none}
+.rec>li{flex:0 0 84vw;max-width:520px;scroll-snap-align:start}
+.rec__plate{overflow:hidden;border-radius:2px;background:var(--panel)}
+.rec__plate img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rec__cap{padding-top:18px}
+.rec__name{font:400 36px/1 var(--shout);text-transform:uppercase;margin-top:10px}
+.rec__ing{margin-top:8px;max-width:34ch}
+.sig__bar{height:1px;background:var(--line);margin-top:28px;overflow:hidden}
+.sig__bar i{display:block;width:16.667%;height:100%;background:var(--ink);transform-origin:0 50%;will-change:transform}
+html:not(.js) .sig__bar,html:not(.js) .sig__count{display:none}
+@media (min-width:1000px){
+  .sig .h2{font-size:clamp(72px,8.6vw,140px)}
+  .sig__bar{display:none}
+  .rec{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 24px;overflow:visible;padding:0;width:min(100% - 2*var(--gutter),var(--max));margin:56px auto 0}
+  .rec>li{max-width:none}
+  /* with JS: six names on the left, one sticky plate on the right that crossfades */
+  html.js .rec{grid-template-columns:5fr 7fr;gap:0 64px}
+  html.js .rec>li{display:contents}
+  html.js .rec__cap{grid-column:1;padding:30px 0 34px;border-top:1px solid var(--line);opacity:.34;transition:opacity .5s var(--ease);cursor:default}
+  html.js .rec>li:last-child .rec__cap{border-bottom:1px solid var(--line)}
+  html.js .rec>li.is-active .rec__cap{opacity:1}
+  html.js .rec__name{font-size:clamp(48px,4.6vw,72px)}
+  html.js .rec__ing{font-size:18px}
+  html.js .rec__plate{grid-column:2;grid-row:1/span 6;align-self:start;position:sticky;top:calc(50vh - (min(100vw,var(--max)) - 2*var(--gutter) - 64px)*.21875);opacity:0;transition:opacity .7s var(--ease)}
+  html.js .rec>li.is-active .rec__plate{opacity:1;z-index:1}
+  html.js .rec__plate img{transform:scale(1.04);transition:transform 1.4s var(--ease)}
+  html.js .rec>li.is-active .rec__plate img{transform:none}
+}
+
+/* ---------- avis ---------- */
+.avis{padding-block:88px 72px}
+.avis__num{font:400 clamp(180px,58vw,300px)/.8 var(--shout);color:var(--red);margin:22px 0 0 -.005em;font-variant-numeric:tabular-nums}
+.avis__stars{position:relative;display:inline-flex;gap:4px;font-size:22px;margin-top:46px}
+.avis__stars .star{fill:var(--line)}
+.avis__stars span{position:absolute;inset:0;display:flex;gap:4px;overflow:hidden;width:calc((4.3*1em + 4*4px)/(5*1em + 4*4px)*100%)}
+.avis__stars span .star{fill:var(--mustard)}
+.avis__sum{margin-top:10px;color:var(--ink)}
+.bd{margin-top:36px;display:grid;gap:12px}
+.bd li{display:grid;grid-template-columns:34px 1fr 62px;align-items:center;gap:10px;color:var(--ink)}
+.bd .star{font-size:11px;margin:-.25em 0 0 .25em}
+.bd__k{display:flex;align-items:center}
+.bd__bar{height:3px;background:var(--line)}
+.bd__bar i{display:block;height:100%;background:var(--ink);transform:scaleX(var(--v));transform-origin:0 50%}
+.bd__n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;margin-right:-.18em}
+html.motion [data-rv] .bd__bar i{transform:scaleX(0);transition:transform 1.3s var(--ease);transition-delay:calc(var(--i,0)*90ms + 200ms)}
+html.motion [data-rv].in .bd__bar i{transform:scaleX(var(--v))}
+.quotes{display:flex;gap:12px;margin-top:56px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter);padding-inline:var(--gutter);scrollbar-width:none}
+.quotes::-webkit-scrollbar{display:none}
+.q{flex:0 0 78vw;max-width:400px;scroll-snap-align:start;display:flex;flex-direction:column;padding:22px 0 0;border-top:1px solid var(--ink)}
+.q__stars{display:flex;gap:3px;font-size:14px}
+.q blockquote{font:600 22px/1.25 var(--speak);margin-top:16px;flex:1}
+.q__by{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
+.q__by b{font-weight:400;color:var(--ink)}
+.also{display:grid;gap:0;margin-top:56px;border-bottom:1px solid var(--line)}
+.also li{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.also b{font:400 56px/1 var(--shout);min-width:2.3em}
+.also b small{font-size:.5em}
+.avis__end{margin-top:26px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.avis__btns{display:flex;flex-wrap:wrap;gap:8px}
+@media (min-width:600px) and (max-width:999px){
+  .avis__top{display:grid;grid-template-columns:auto 1fr;column-gap:44px;align-items:end}
+  .avis__stars{margin-top:0}
+  .avis__side{padding-bottom:10px}
+}
+@media (min-width:1000px){
+  .avis{padding-block:160px 130px}
+  .avis__top{display:grid;grid-template-columns:7fr 5fr;column-gap:64px;align-items:end}
+  .avis__side{padding-bottom:1.2vw}
+  .avis__stars{margin-top:0}
+  .avis__sum{font-size:13px;margin-top:14px}
+  .bd li{grid-template-columns:40px 1fr 74px;gap:14px}
+  .bd .label{font-size:13px}
+  .bd__bar{height:4px}
+  .avis__num{font-size:clamp(300px,30vw,480px);margin-top:28px}
+  .avis__stars{font-size:28px}
+  .bd{margin:44px 0 0;gap:20px}
+  .quotes{display:grid;grid-template-columns:repeat(6,1fr);gap:56px 24px;overflow:visible;padding:0;width:min(100% - 2*var(--gutter),var(--max));margin:110px auto 0}
+  .q{grid-column:span 2;max-width:none}
+  .q:nth-child(4){grid-column:2/span 2}
+  .q:nth-child(5){grid-column:4/span 2}
+  .q blockquote{font-size:24px}
+  .also{grid-template-columns:repeat(3,1fr);column-gap:24px;margin-top:110px}
+  .also b{font-size:72px}
+  .also li{grid-template-columns:1fr;align-content:start;row-gap:14px;font-size:19px;padding:26px 0 28px}
+  .also li>span{max-width:26ch}
+  .avis__end{flex-direction:row;justify-content:space-between;align-items:center}
+}
+
+/* ---------- gallery ---------- */
+.gal{padding-block:72px 64px;overflow:hidden}
+.gal .h2{margin-top:14px}
+.gal__rows{display:grid;gap:10px;margin-top:36px}
+.gal__row{overflow-x:auto;scrollbar-width:none}
+.gal__row::-webkit-scrollbar{display:none}
+.gal__track{display:flex;gap:10px;width:max-content;padding-inline:var(--gutter)}
+.gal__track img{height:clamp(170px,26vw,330px);width:auto;border-radius:2px;background:var(--panel)}
+.gal__cap{margin-top:22px}
+@media (hover:hover) and (pointer:fine){
+  html.motion .gal__row{overflow:hidden}
+  html.motion .gal__track{padding-inline:0 10px}
+  html.motion .gal.run .gal__track.loop{animation:mq 90s linear infinite}
+  html.motion .gal.run .gal__row:nth-child(2) .gal__track.loop{animation-direction:reverse;animation-duration:110s}
+}
+@media (min-width:1100px){.gal{padding-block:130px 110px}.gal__rows{gap:14px;margin-top:56px}.gal__track{gap:14px}}
+@media (min-width:1100px) and (hover:hover) and (pointer:fine){html.motion .gal__track{padding-inline:0 14px}}
+
+/* ---------- order + info ---------- */
+.ord{padding-block:72px 64px;border-top:1px solid var(--line)}
+.ord__top{position:relative}
+.ord__top>div:last-child{position:relative;z-index:1}
+/* the still is a square frame on pure white that overhangs its slot: multiply makes the white vanish, so it never masks the hairline or the caption */
+.ord__still{width:min(78vw,520px);aspect-ratio:1.476;margin:0 calc(-1*var(--gutter)) 6px auto;mix-blend-mode:multiply}
+.ord .h2{font-size:clamp(64px,19.5vw,120px);margin-top:12px}
+.rows{margin-top:36px;display:grid;gap:10px}
+/* address picker: shared with assets/site.css */
+.pick{margin-top:34px}
+.pick__tabs{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;margin-top:12px;border-radius:2px;box-shadow:inset 0 0 0 1.5px var(--ink)}
+.pick__tabs input{position:absolute;opacity:0;pointer-events:none}
+.pick__tabs label{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font:600 17px/1 var(--speak);cursor:pointer;transition:color .45s var(--ease);-webkit-tap-highlight-color:transparent}
+.pick__pill{position:absolute;left:0;top:0;bottom:0;width:50%;background:var(--ink);border-radius:2px;transition:transform .55s var(--ease)}
+.pick__tabs input:nth-of-type(2):checked~.pick__pill{transform:translateX(100%)}
+.pick__tabs input:nth-of-type(1):checked~label:nth-of-type(1),.pick__tabs input:nth-of-type(2):checked~label:nth-of-type(2){color:#fff}
+.pick__tabs input:focus-visible~.pick__pill{outline:2px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--mustard)}
+.pick__addr{margin-top:14px;font-size:17px}
+html:not(.js) .pick__tabs,html:not(.js) .pick__addr{display:none}
+html.js .pick__alt{display:none}
+.pick__alt{margin-top:22px;font-size:16px;line-height:1.7}
+.pick__alt a{border-bottom:1px solid var(--ink)}
+.pick+.rows{margin-top:26px}
+.row{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;padding:0 20px;border-radius:2px;font:600 clamp(17px,5.1vw,20px)/1.15 var(--speak);transition:transform .25s var(--ease),color .35s var(--ease)}
+.row::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--ease)}
+.row span{white-space:nowrap}
+@media (max-width:380px){.row{gap:10px;padding:0 16px}}
+.row .ico{font-size:26px;transition:transform .5s var(--ease)}
+.row--red{background:var(--red);color:#fff}.row--red::before{background:var(--red-press)}
+.row--line{box-shadow:inset 0 0 0 1.5px var(--ink)}.row--line::before{background:var(--ink)}
+.row:active{transform:scale(.985)}.row:active::before{transform:none}.row--line:active{color:#fff}
+@media (hover:hover) and (pointer:fine){.row:hover::before{transform:none}.row:hover .ico{transform:translate(8px,-8px)}.row--line:hover{color:#fff}}
+.info{margin-top:52px;display:grid;grid-template-columns:1fr 1fr;gap:30px 16px}
+.info dt{margin-bottom:8px}
+.info dd{font-size:16px;line-height:1.45}
+.info a{display:inline-flex;align-items:flex-end;min-height:44px;border-bottom:1px solid var(--ink);padding:0 0 1px;margin-top:-11px}
+.info__w{grid-column:1/-1}
+.info__l{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:11px}
+@media (min-width:1000px){
+  .ord{padding-block:130px 110px}
+  .ord__top{display:grid;grid-template-columns:7fr 5fr;align-items:end;column-gap:24px}
+  .ord__still{grid-column:2;grid-row:1;width:auto;margin:0 0 -2% 0}
+  .ord .h2{font-size:clamp(110px,12.4vw,210px)}
+  .rows{grid-template-columns:1fr 1fr;gap:24px;margin-top:64px}
+  .row{min-height:104px;padding:0 32px;font-size:28px}
+  .rows .row--w{grid-column:1/-1;min-height:80px;font-size:22px}
+  .pick{margin-top:56px}
+  .pick+.rows{margin-top:30px}
+  .info{grid-template-columns:repeat(5,auto);justify-content:space-between;gap:24px;margin-top:80px}
+  .info__w{grid-column:auto}
+  .info dd{font-size:17px;max-width:24ch}
+}
+
+/* ---------- footer ---------- */
+/* shared with assets/site.css */
+.foot{position:relative;z-index:3;background:#fff;padding-bottom:36px}
+.foot__in{display:grid;gap:16px;padding-top:34px}
+.foot__logo{justify-self:start}
+.foot img{height:54px;width:auto}
+.foot p{color:var(--ink-2)}
+.foot__nav{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;margin:6px 0 8px;border-bottom:1px solid var(--line)}
+.foot__nav a{display:flex;align-items:center;min-height:46px;padding-top:.2em;border-top:1px solid var(--line);font:400 11px/1.3 var(--label);text-transform:uppercase;letter-spacing:.18em;color:var(--ink)}
+.foot__a span{display:block;margin-bottom:4px;color:var(--ink)}
+@media (min-width:900px){
+  .foot{padding-bottom:44px}
+  .foot__in{grid-template-columns:repeat(4,auto);justify-content:space-between;align-items:start;column-gap:40px;row-gap:36px}
+  .foot__nav{grid-column:2/-1;justify-self:end;align-self:center;display:flex;gap:34px;margin:0;border:0}
+  .foot__nav a{min-height:44px;border:0;font-size:12px}
+}
+@media (min-width:900px) and (hover:hover){.foot__nav a:hover{box-shadow:inset 0 -1px 0 var(--ink)}}
+
+/* ---------- dock (phones) ---------- */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);transform:translateY(102%);visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s}
+.dock.is-on{transform:none;visibility:visible;transition:transform .6s var(--ease)}
+.dock .btn{min-height:52px}
+html:not(.js) .dock{display:none}
+@media (min-width:1100px){.dock{display:none}}
+
+/* ---------- cursor (fine pointers, motion only) ---------- */
+.cur{display:none}
+@media (hover:hover) and (pointer:fine){
+  html.motion .cur{display:block;position:fixed;left:0;top:0;z-index:60;pointer-events:none;will-change:transform;opacity:0;transition:opacity .3s}
+  html.motion .cur.is-live{opacity:1}
+  .cur i{position:absolute;left:-42px;top:-42px;width:84px;height:84px;border-radius:50%;background:var(--ink);transform:scale(.1);transition:transform .45s var(--ease)}
+  .cur b{position:absolute;left:-42px;top:-42px;width:84px;height:84px;display:grid;place-items:center;padding-top:.2em;font:400 11px/1 var(--label);letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:0;transition:opacity .2s}
+  .cur.is-big i{transform:none}
+  .cur.is-big b{opacity:1;transition-delay:.1s}
+}
+
+body.paused *,body.paused *::before,body.paused *::after{animation-play-state:paused!important}
+
+/* pages cross-fade into each other where the browser supports it (ignored elsewhere) */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.35s;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+}
+
+/* reduced motion: every transition and loop off; the static layout above is the final state */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html.js .loader{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 1.8 3.1 6.6 7.1.9-5.2 5 1.3 7.1L12 18l-6.3 3.4L7 14.3l-5.2-5 7.1-.9z"/></symbol>
+</svg>
+
+<div class="loader" aria-hidden="true">
+  <svg viewBox="0 0 64 26"><path style="--i:0" d="M6 23 18 3"/><path style="--i:1" d="M18 23 30 3"/><path style="--i:2" d="M30 23 42 3"/><path style="--i:3" d="M42 23 54 3"/><path style="--i:4" d="M58 23 46 3"/><path style="--i:5" d="M46 23 34 3"/><path style="--i:6" d="M34 23 22 3"/><path style="--i:7" d="M22 23 10 3"/></svg>
+</div>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="Los Tacos Hermanos, haut de page"><img src="assets/logo.png" width="465" height="208" alt="Los Tacos Hermanos"></a>
+  <div class="nav__r">
+    <nav class="nav__links" aria-label="Pages du site"><a href="carte.html">La carte</a><a href="adresses.html">Adresses</a></nav>
+    <span class="chip">Halal</span>
+    <a class="btn btn--red nav__cta" href="https://www.ubereats.com/ch/store/los-tacos-hermanos-malley/gml3dRxESaaY1Wrqw46-Kg" target="_blank" rel="noopener">Commander <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__t">Menu</span><span class="burger__i" aria-hidden="true"><i></i><i></i></span></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu principal">
+  <ol class="menu__list" role="list">
+    <li style="--i:0"><a href="#top" aria-current="page"><span class="label">01</span><span class="menu__n"><span class="mask"><span class="w">Accueil</span></span></span></a></li>
+    <li style="--i:1"><a href="carte.html"><span class="label">02</span><span class="menu__n"><span class="mask"><span class="w">La carte</span></span></span></a></li>
+    <li style="--i:2"><a href="adresses.html"><span class="label">03</span><span class="menu__n"><span class="mask"><span class="w">Adresses</span></span></span></a></li>
+  </ol>
+  <div class="menu__foot">
+    <p class="label">Commander · Malley</p>
+    <div class="menu__order">
+      <a class="btn btn--red" href="https://www.ubereats.com/ch/store/los-tacos-hermanos-malley/gml3dRxESaaY1Wrqw46-Kg" target="_blank" rel="noopener">Uber Eats <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+      <a class="btn btn--ink" href="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-1" target="_blank" rel="noopener">Just Eat <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+    </div>
+    <p class="menu__meta label"><a href="adresses.html#chauderon">Commander à Chauderon</a><a href="mentions-legales.html">Mentions légales</a></p>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+  <!-- 1. hero -->
+  <section class="hero" id="top">
+    <h1 class="hero__h">
+      <span class="hero__l hero__l1"><span class="mask"><span class="w">Grillé dehors.</span></span></span>
+      <span class="slot slot--closed hero__slot" aria-hidden="true"><img class="ghost" id="heroStill" src="seq/turn_000.webp" width="760" height="760" alt="" fetchpriority="high" decoding="async"></span>
+      <span class="hero__l hero__l2"><span class="mask"><span class="w">Fondant dedans.</span></span></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__sub">French tacos grillés à la commande, à Lausanne.</p>
+      <div class="hero__cta" id="heroCta">
+        <a class="btn btn--red" href="https://www.ubereats.com/ch/store/los-tacos-hermanos-malley/gml3dRxESaaY1Wrqw46-Kg" target="_blank" rel="noopener">Uber Eats <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+        <a class="btn btn--line" href="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-1" target="_blank" rel="noopener">Just Eat <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+      </div>
+      <a class="trust label" href="#avis"><svg class="star" aria-hidden="true"><use href="#star"/></svg><span>4,3 sur Google · 1<span class="ns">&#8239;</span>479 avis · Halal</span></a>
+    </div>
+  </section>
+
+  <!-- 2. ribbon -->
+  <div class="mq" id="mq">
+    <div class="mq__in">
+      <ul class="mq__set"><li>French tacos</li><li>Burgers</li><li>Salades</li><li>Snacks</li><li>Frites</li><li>Desserts</li><li>Halal</li></ul>
+      <ul class="mq__set" aria-hidden="true"><li>French tacos</li><li>Burgers</li><li>Salades</li><li>Snacks</li><li>Frites</li><li>Desserts</li><li>Halal</li></ul>
+      <ul class="mq__set" aria-hidden="true"><li>French tacos</li><li>Burgers</li><li>Salades</li><li>Snacks</li><li>Frites</li><li>Desserts</li><li>Halal</li></ul>
+    </div>
+  </div>
+
+  <!-- 3. manifesto -->
+  <section class="man" id="manifeste" aria-label="Le tacos, en sept lignes">
+    <div class="man__pin">
+      <div class="slot slot--closed" aria-hidden="true"><div class="ghost"></div></div>
+      <p class="verse" id="verse">
+        <span class="vl">Une tortilla.</span>
+        <span class="vl">Des frites.</span>
+        <span class="vl">Votre viande.</span>
+        <span class="vl">Notre sauce</span>
+        <span class="vl">fromagère maison.</span>
+        <span class="vl">On plie, on grille,</span>
+        <span class="vl">et c&rsquo;est prêt.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 4. anatomy -->
+  <section class="ana" id="anatomie" aria-labelledby="anaT">
+    <div class="ana__pin">
+      <div class="ana__grid">
+        <header class="ana__head">
+          <p class="label">Coupé en deux</p>
+          <h2 class="h2" id="anaT"><span class="mask"><span class="w">À l&rsquo;intérieur</span></span></h2>
+        </header>
+        <ol class="cos" role="list">
+          <li class="co co--1"><span class="co__n label">01</span><h3 class="co__t">Tortilla grillée</h3><p class="co__d">Pliée serrée, marquée au grill.</p></li>
+          <li class="co co--2"><span class="co__n label">02</span><h3 class="co__t">Frites dedans</h3><p class="co__d">C&rsquo;est ça, le French tacos.</p></li>
+          <li class="co co--3"><span class="co__n label">03</span><h3 class="co__t">Votre viande</h3><p class="co__d">Hachée, poulet, cordon bleu, tenders, nuggets ou falafels.</p></li>
+          <li class="co co--4"><span class="co__n label">04</span><h3 class="co__t">Sauce fromagère</h3><p class="co__d">Maison, généreuse et coulante.</p></li>
+        </ol>
+        <div class="slot slot--open cut" id="cut">
+          <img class="ghost" id="openStill" src="seq/open_045.webp" width="760" height="760" loading="lazy" decoding="async" alt="Un French tacos coupé en deux&#8239;: tortilla grillée, frites, viande hachée, poulet et sauce fromagère.">
+          <div class="pins" id="pins">
+            <div class="pin pin--t pin--l" style="--x:21.6%;--y:28.2%"><i class="pin__h"></i><i class="pin__v"></i><button class="pin__dot" type="button" aria-label="01, tortilla grillée"></button></div>
+            <div class="pin pin--t pin--r" style="--x:53.4%;--y:30.8%"><i class="pin__h"></i><i class="pin__v"></i><button class="pin__dot" type="button" aria-label="02, frites dedans"></button></div>
+            <div class="pin pin--b pin--r" style="--x:66.2%;--y:58.9%"><i class="pin__h"></i><i class="pin__v"></i><button class="pin__dot" type="button" aria-label="03, votre viande"></button></div>
+            <div class="pin pin--b pin--l" style="--x:39.7%;--y:57.8%"><i class="pin__h"></i><i class="pin__v"></i><button class="pin__dot" type="button" aria-label="04, sauce fromagère"></button></div>
+          </div>
+        </div>
+        <p class="hint label" aria-hidden="true">Faites défiler pour l&rsquo;ouvrir</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="stage"><div class="rig" id="rig"><canvas id="cv" width="760" height="760" aria-hidden="true"></canvas><i class="cutline" aria-hidden="true"></i></div></div>
+
+  <div class="sheet">
+
+    <!-- 5. sizes -->
+    <section class="sec sz" id="tailles" aria-labelledby="szT">
+      <div class="wrap">
+        <header class="sz__head" data-rv>
+          <p class="label rv">Les tailles</p>
+          <h2 class="h2" id="szT"><span class="mask"><span class="w">Du Mini au kilo.</span></span></h2>
+          <p class="lead rv" style="--i:2">Chaque menu tacos vient avec une sauce et une boisson 33&nbsp;cl au choix.</p>
+        </header>
+        <ol class="sz__list" data-rv role="list">
+          <li class="sz__row rv" style="--i:0;--fs:40px"><span class="label">01</span><h3 class="sz__name">Mini</h3><p class="sz__meta"><span class="sz__marks" aria-hidden="true"><i class="mk"></i></span>1 viande</p></li>
+          <li class="sz__row rv" style="--i:1;--fs:52px"><span class="label">02</span><h3 class="sz__name">Simple</h3><p class="sz__meta"><span class="sz__marks" aria-hidden="true"><i class="mk"></i></span>1 viande</p></li>
+          <li class="sz__row rv" style="--i:2;--fs:68px"><span class="label">03</span><h3 class="sz__name">Double</h3><p class="sz__meta"><span class="sz__marks" aria-hidden="true"><i class="mk"></i><i class="mk" style="--m:1"></i></span>2 viandes</p></li>
+          <li class="sz__row rv" style="--i:3;--fs:96px"><span class="label">04</span><h3 class="sz__name">Maxi</h3><p class="sz__meta"><span class="sz__kg">1 kg</span><span class="sz__marks" aria-hidden="true"><i class="mk"></i><i class="mk" style="--m:1"></i><i class="mk" style="--m:2"></i></span>3 viandes</p></li>
+        </ol>
+        <p class="sz__also label">Aussi à la carte<span class="ns">&#8239;</span>: burgers, salades, snacks, frites, desserts</p>
+        <p class="sz__more"><a class="btn btn--line" href="carte.html">Voir toute la carte <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- 6. signatures -->
+    <section class="sec sig" id="signatures" aria-labelledby="sigT">
+      <div class="wrap" data-rv>
+        <div class="sig__top rv"><p class="label">Les signatures</p><p class="label sig__count" aria-hidden="true"><span id="sigN">01</span> / 06</p></div>
+        <h2 class="h2" id="sigT"><span class="mask"><span class="w">Six recettes maison.</span></span></h2>
+      </div>
+      <ol class="rec" id="rec" role="list">
+        <li class="is-active"><figure class="rec__plate" data-cur="Voir"><img src="img/original.webp" width="960" height="720" loading="lazy" decoding="async" alt="L’Original coupé en deux&#8239;: viande hachée, poulet, frites et sauce algérienne."></figure><div class="rec__cap" tabindex="0"><p class="label">N° 01 / 06</p><h3 class="rec__name">L&rsquo;Original</h3><p class="rec__ing">Viande hachée de bœuf, escalope de poulet, sauce algérienne.</p></div></li>
+        <li><figure class="rec__plate" data-cur="Voir"><img src="img/valaisan.webp" width="960" height="720" loading="lazy" decoding="async" alt="Le Valaisan coupé en deux&#8239;: viande hachée, cordon bleu, raclette fondue et lardons."></figure><div class="rec__cap" tabindex="0"><p class="label">N° 02 / 06</p><h3 class="rec__name">Le Valaisan</h3><p class="rec__ing">Viande hachée, cordon bleu, raclette, lardons.</p></div></li>
+        <li><figure class="rec__plate" data-cur="Voir"><img src="img/fromages.webp" width="960" height="720" loading="lazy" decoding="async" alt="Le 3 Fromages coupé en deux&#8239;: viande hachée, poulet pané et fromages fondus."></figure><div class="rec__cap" tabindex="0"><p class="label">N° 03 / 06</p><h3 class="rec__name">Le 3 Fromages</h3><p class="rec__ing">Viande hachée, poulet pané, chèvre, raclette.</p></div></li>
+        <li><figure class="rec__plate" data-cur="Voir"><img src="img/chevre.webp" width="960" height="720" loading="lazy" decoding="async" alt="Le Chèvre Miel coupé en deux&#8239;: poulet, fromage de chèvre et miel."></figure><div class="rec__cap" tabindex="0"><p class="label">N° 04 / 06</p><h3 class="rec__name">Le Chèvre Miel</h3><p class="rec__ing">Escalope de poulet, fromage de chèvre, miel.</p></div></li>
+        <li><figure class="rec__plate" data-cur="Voir"><img src="img/vege.webp" width="960" height="720" loading="lazy" decoding="async" alt="Le Végétarien coupé en deux&#8239;: falafels, crudités, frites et fromage."></figure><div class="rec__cap" tabindex="0"><p class="label">N° 05 / 06</p><h3 class="rec__name">Le Végétarien</h3><p class="rec__ing">Falafels, salade, tomates, oignons rouges, frites, fromage.</p></div></li>
+        <li><figure class="rec__plate" data-cur="Voir"><img src="img/leger.webp" width="960" height="720" loading="lazy" decoding="async" alt="Le Léger coupé en deux&#8239;: poulet et sauce blanche."></figure><div class="rec__cap" tabindex="0"><p class="label">N° 06 / 06</p><h3 class="rec__name">Le Léger</h3><p class="rec__ing">Poulet, sauce blanche.</p></div></li>
+      </ol>
+      <div class="wrap"><div class="sig__bar" aria-hidden="true"><i id="sigBar"></i></div></div>
+    </section>
+
+    <!-- 7. reviews -->
+    <section class="avis" id="avis" aria-labelledby="avisT">
+      <div class="wrap avis__top" data-rv>
+        <div>
+          <h2 class="label rv" id="avisT">Avis Google · Malley</h2>
+          <p class="avis__num rv" style="--i:1"><span class="vh">Note<span class="ns">&#8239;</span>: </span><span data-count="4.3" data-dec="1">4,3</span></p>
+        </div>
+        <div class="avis__side">
+          <p class="avis__stars rv" style="--i:2" aria-hidden="true">
+            <svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg>
+            <span><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></span>
+          </p>
+          <p class="avis__sum label rv" style="--i:3">sur 5 · 1<span class="ns">&#8239;</span>479 avis Google</p>
+        <ol class="bd" role="list" aria-label="Répartition des 1&#8239;479 avis Google">
+          <li class="rv" style="--i:2"><span class="bd__k label">5<svg class="star" aria-hidden="true"><use href="#star"/></svg><span class="vh"> étoiles</span></span><span class="bd__bar" aria-hidden="true"><i style="--v:1"></i></span><span class="bd__n label">1<span class="ns">&#8239;</span>038</span></li>
+          <li class="rv" style="--i:3"><span class="bd__k label">4<svg class="star" aria-hidden="true"><use href="#star"/></svg><span class="vh"> étoiles</span></span><span class="bd__bar" aria-hidden="true"><i style="--v:.1628"></i></span><span class="bd__n label">169</span></li>
+          <li class="rv" style="--i:4"><span class="bd__k label">3<svg class="star" aria-hidden="true"><use href="#star"/></svg><span class="vh"> étoiles</span></span><span class="bd__bar" aria-hidden="true"><i style="--v:.0896"></i></span><span class="bd__n label">93</span></li>
+          <li class="rv" style="--i:5"><span class="bd__k label">2<svg class="star" aria-hidden="true"><use href="#star"/></svg><span class="vh"> étoiles</span></span><span class="bd__bar" aria-hidden="true"><i style="--v:.0405"></i></span><span class="bd__n label">42</span></li>
+          <li class="rv" style="--i:6"><span class="bd__k label">1<svg class="star" aria-hidden="true"><use href="#star"/></svg><span class="vh"> étoile</span></span><span class="bd__bar" aria-hidden="true"><i style="--v:.132"></i></span><span class="bd__n label">137</span></li>
+        </ol>
+        </div>
+      </div>
+
+      <ul class="quotes" data-rv role="list">
+        <li class="q rv" style="--i:0"><p class="q__stars" role="img" aria-label="5 étoiles sur 5"><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></p><blockquote>«&nbsp;Tacos super bon<span class="ns">&#8239;</span>!&nbsp;»</blockquote><p class="q__by label"><b>Yanax, Local Guide</b><span>Avis Google</span></p></li>
+        <li class="q rv" style="--i:1"><p class="q__stars" role="img" aria-label="5 étoiles sur 5"><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></p><blockquote>«&nbsp;L&rsquo;un des meilleurs endroits où j&rsquo;ai mangé des tacos.&nbsp;»</blockquote><p class="q__by label"><b>Alsleman M.</b><span>Avis Google</span></p></li>
+        <li class="q rv" style="--i:2"><p class="q__stars" role="img" aria-label="5 étoiles sur 5"><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></p><blockquote>«&nbsp;Toujours au top<span class="ns">&#8239;</span>! Les viandes sont très bonnes.&nbsp;»</blockquote><p class="q__by label"><b>David</b><span>Avis Google</span></p></li>
+        <li class="q rv" style="--i:3"><p class="q__stars" role="img" aria-label="5 étoiles sur 5"><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></p><blockquote>«&nbsp;Le service est rapide et très efficace<span class="ns">&#8239;</span>!&nbsp;»</blockquote><p class="q__by label"><b>Selmen F.</b><span>Avis Google</span></p></li>
+        <li class="q rv" style="--i:4"><p class="q__stars" role="img" aria-label="5 étoiles sur 5"><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></p><blockquote>«&nbsp;Bravo à toute l&rsquo;équipe<span class="ns">&#8239;</span>!&nbsp;»</blockquote><p class="q__by label"><b>Bouame K. E.</b><span>Avis Google</span></p></li>
+      </ul>
+
+      <div class="wrap" data-rv>
+        <ul class="also" role="list">
+          <li class="rv"><b><span data-count="4.4" data-dec="1" data-sep=".">4.4</span><small> / 5</small></b><span>sur Uber Eats</span></li>
+          <li class="rv" style="--i:1"><b><span data-count="91">91</span><small><span class="ns">&#8239;</span>%</small></b><span>d&rsquo;avis positifs sur le menu tacos Double (1<span class="ns">&#8239;</span>466 notes)</span></li>
+          <li class="rv" style="--i:2"><b><span data-count="4.3" data-dec="1">4,3</span><small> / 5</small></b><span>sur Google pour notre adresse de Chauderon (371 avis)</span></li>
+        </ul>
+        <div class="avis__end rv" style="--i:3">
+          <p class="label">Notes Google du 11 décembre 2026. Notes Uber Eats du 8 décembre 2026.</p>
+          <p class="avis__btns">
+            <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Los+Tacos+Hermanos%2C+Chemin+de+Renens+56C%2C+1004+Lausanne&amp;query_place_id=ChIJtcrW98UxjEcRSawT988CT4M" target="_blank" rel="noopener">Lire les avis sur Google <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+            <a class="btn btn--line" href="https://search.google.com/local/writereview?placeid=ChIJtcrW98UxjEcRSawT988CT4M" target="_blank" rel="noopener">Laisser un avis <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. gallery -->
+    <section class="gal" id="galerie" aria-labelledby="galT">
+      <div class="wrap" data-rv>
+        <p class="label rv">Galerie</p>
+        <h2 class="h2" id="galT"><span class="mask"><span class="w">Sorti du grill.</span></span></h2>
+      </div>
+      <div class="gal__rows">
+        <div class="gal__row"><div class="gal__track">
+          <img src="img/galerie/g001.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos coupé en deux sur une planche, fromage filant.">
+          <img src="img/galerie/g004.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos grillé ouvert, poulet pané et viande hachée.">
+          <img src="img/galerie/g002.webp" width="700" height="1242" loading="lazy" decoding="async" alt="Deux moitiés de French tacos aux frites, vues de dessus.">
+          <img src="img/galerie/g005.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos coupé, poulet, frites et sauce.">
+          <img src="img/galerie/g008.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos doré au grill, fromage fondu qui s’étire.">
+          <img src="img/galerie/g010.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos au poulet, sauce blanche, encore fumant.">
+        </div></div>
+        <div class="gal__row"><div class="gal__track">
+          <img src="img/galerie/g013.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos coupé en deux, sauce qui coule sur la planche.">
+          <img src="img/galerie/g019.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos marqué au grill, frites et fromage.">
+          <img src="img/galerie/g006.webp" width="700" height="1242" loading="lazy" decoding="async" alt="French tacos à la viande hachée et au poulet pané, empilé.">
+          <img src="img/galerie/g020.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos garni de frites, viande hachée et fromage fondu.">
+          <img src="img/galerie/g022.webp" width="900" height="491" loading="lazy" decoding="async" alt="Deux moitiés de French tacos face à face sur une planche en bois.">
+          <img src="img/galerie/g025.webp" width="900" height="491" loading="lazy" decoding="async" alt="French tacos au poulet croustillant, coupé en deux.">
+        </div></div>
+      </div>
+      <p class="wrap gal__cap label">Photos<span class="ns">&#8239;</span>: suggestion de présentation.</p>
+    </section>
+
+    <!-- 9. order + info -->
+    <section class="ord" id="commander" aria-labelledby="ordT">
+      <div class="wrap">
+        <div class="ord__top" data-rv>
+          <div class="slot slot--closed ord__still rv"><img class="ghost" src="seq/turn_000.webp" width="760" height="760" loading="lazy" decoding="async" alt="Un French tacos grillé, entier."></div>
+          <div>
+            <p class="label rv">Commander</p>
+            <h2 class="h2" id="ordT"><span class="mask"><span class="w">Envie d&rsquo;un tacos<span class="ns">&#8239;</span>?</span></span></h2>
+          </div>
+        </div>
+        <div class="pick" data-rv>
+          <p class="label rv" id="pickL">Votre adresse</p>
+          <div class="pick__tabs rv" role="radiogroup" aria-labelledby="pickL" style="--i:1">
+            <input type="radio" name="shop" id="shopA" checked data-ue="https://www.ubereats.com/ch/store/los-tacos-hermanos-malley/gml3dRxESaaY1Wrqw46-Kg" data-je="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-1" data-addr="Chemin de Renens 56C, 1004 Lausanne">
+            <input type="radio" name="shop" id="shopB" data-ue="https://www.ubereats.com/ch/store/los-tacos-hermanos-chauderon/cUGfm9KHQl2wVBHg87HQpA" data-je="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-pully" data-cc="https://www.los-tacos-hermanos-2.mywhop.com/" data-addr="Chemin des Cèdres 2b, 1004 Lausanne">
+            <label for="shopA">Malley</label>
+            <label for="shopB">Chauderon</label>
+            <i class="pick__pill" aria-hidden="true"></i>
+          </div>
+          <p class="pick__addr rv" style="--i:2" aria-live="polite">Chemin de Renens 56C, 1004 Lausanne</p>
+        </div>
+        <div class="rows" data-rv>
+          <a class="row row--red rv" data-ue data-cur="Commander" href="https://www.ubereats.com/ch/store/los-tacos-hermanos-malley/gml3dRxESaaY1Wrqw46-Kg" target="_blank" rel="noopener"><span>Commander sur Uber Eats</span><svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+          <a class="row row--line rv" style="--i:1" data-je data-cur="Commander" href="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-1" target="_blank" rel="noopener"><span>Commander sur Just Eat</span><svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+          <a class="row row--line row--w rv" style="--i:2" data-cc data-cur="Commander" href="https://www.los-tacos-hermanos-2.mywhop.com/" target="_blank" rel="noopener" hidden><span>Click &amp; Collect à Chauderon</span><svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+        </div>
+        <p class="pick__alt">À Chauderon, Chemin des Cèdres&nbsp;2b<span class="ns">&#8239;</span>: <a href="https://www.ubereats.com/ch/store/los-tacos-hermanos-chauderon/cUGfm9KHQl2wVBHg87HQpA" target="_blank" rel="noopener">Uber Eats</a>, <a href="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-pully" target="_blank" rel="noopener">Just Eat</a> ou <a href="https://www.los-tacos-hermanos-2.mywhop.com/" target="_blank" rel="noopener">Click &amp; Collect</a>.</p>
+        <dl class="info" data-rv>
+          <div class="rv info__w"><dt class="label">Malley</dt><dd>Chemin de Renens&nbsp;56C<br>1004 Lausanne<span class="info__l"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Tacos+Hermanos%2C+Chemin+de+Renens+56C%2C+1004+Lausanne&amp;destination_place_id=ChIJtcrW98UxjEcRSawT988CT4M" target="_blank" rel="noopener">Itinéraire</a><a href="tel:+41767789723">076&nbsp;778&nbsp;97&nbsp;23</a></span></dd></div>
+          <div class="rv info__w" style="--i:1"><dt class="label">Chauderon</dt><dd>Chemin des Cèdres&nbsp;2b<br>1004 Lausanne<span class="info__l"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Tacos+Hermanos+2%2C+Chemin+des+C%C3%A8dres+2b%2C+1004+Lausanne&amp;destination_place_id=ChIJu273aq0vjEcRiMKXpPSz4zM" target="_blank" rel="noopener">Itinéraire</a><a href="tel:+41786912170">078&nbsp;691&nbsp;21&nbsp;70</a></span></dd></div>
+          <div class="rv" style="--i:2"><dt class="label">Horaires</dt><dd>Tous les jours<br>11h à 22h</dd></div>
+          <div class="rv" style="--i:3"><dt class="label">Instagram</dt><dd><a href="https://www.instagram.com/lostacoshermanos_ch/" target="_blank" rel="noopener">@lostacoshermanos_ch</a></dd></div>
+          <div class="rv info__w" style="--i:4"><dt class="label">Service</dt><dd>À emporter et en livraison. Sur place à Malley.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="foot__logo" href="#top" aria-label="Los Tacos Hermanos, haut de page"><img src="assets/logo.png" width="465" height="208" loading="lazy" alt="Los Tacos Hermanos"></a>
+    <nav class="foot__nav" aria-label="Pied de page"><a href="#top" aria-current="page">Accueil</a><a href="carte.html">La carte</a><a href="adresses.html">Adresses</a><a href="mentions-legales.html">Mentions légales</a></nav>
+    <p class="label foot__a"><span>Malley</span>Chemin de Renens 56C, 1004 Lausanne</p>
+    <p class="label foot__a"><span>Chauderon</span>Chemin des Cèdres 2b, 1004 Lausanne</p>
+    <p class="label">Halal</p>
+    <p class="label">Photos<span class="ns">&#8239;</span>: suggestion de présentation.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" inert>
+  <a class="btn btn--red" data-ue href="https://www.ubereats.com/ch/store/los-tacos-hermanos-malley/gml3dRxESaaY1Wrqw46-Kg" target="_blank" rel="noopener">Uber Eats <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+  <a class="btn btn--ink" data-je href="https://www.just-eat.ch/fr/menu/los-tacos-hermanos-1" target="_blank" rel="noopener">Just Eat <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+</div>
+
+<div class="cur" id="cur" aria-hidden="true"><i></i><b></b></div>
+
+<script>
+(() => {
+'use strict';
+const d = document, root = d.documentElement;
+const $ = (s, c) => (c || d).querySelector(s);
+const $$ = (s, c) => Array.from((c || d).querySelectorAll(s));
+const clamp = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v;
+const io = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const rmq = matchMedia('(prefers-reduced-motion: reduce)');
+const fine = matchMedia('(hover:hover) and (pointer:fine)');
+const coarse = matchMedia('(pointer:coarse)');
+const short = matchMedia('(max-height:520px)');               // phones held sideways and very short windows get the static page
+let motion = !rmq.matches && !short.matches;
+let booted = false;                                           // frames are fetched only after the first paint
+let solid = false, ioGone = false, fadeGone = false, orderIn = false;
+
+const nav = $('#nav'), stage = $('#stage'), rig = $('#rig'), cv = $('#cv'), ctx = cv.getContext('2d');
+const hero = $('#top'), heroStill = $('#heroStill'), heroCta = $('#heroCta');
+const anaHead = $('#anaT');
+const man = $('#manifeste'), manPin = $('.man__pin'), manGhost = $('.man .ghost'), verse = $('#verse'), lines = $$('.vl', verse);
+const ana = $('#anatomie'), anaPin = $('.ana__pin'), cut = $('#cut'), openStill = $('#openStill'), pins = $('#pins');
+const pinEls = $$('.pin', pins), coEls = $$('.co', ana);
+const dock = $('#dock'), order = $('#commander');
+
+/* ============ 1. frame store: Blobs in, a sliding window of ImageBitmaps out ============ */
+// unified index: 0..60 = turn_000..060, 61..105 = open_001..045 (open_000 equals turn_060)
+const LAST = 105, WIN = 8, KEEP = 14;
+const src = i => i <= 60 ? 'seq/turn_' + String(i).padStart(3, '0') + '.webp' : 'seq/open_' + String(i - 60).padStart(3, '0') + '.webp';
+const blobs = [], state = new Uint8Array(LAST + 1);          // 0 idle, 1 loading, 2 ready, 3 failed
+const bmps = new Map(), decoding = new Set(), stills = {};   // stills: frames that already exist as <img>
+let queue = [], active = 0, turnQueued = false, openQueued = false;
+let want = 0, drawn = -1, live = false;
+
+function passes(lo, hi, first) {                              // even fill: stride 8, 4, 2, 1
+  const out = [], seen = new Set();
+  const push = i => { if (!seen.has(i)) { seen.add(i); out.push(i); } };
+  if (first != null) push(first);
+  [8, 4, 2, 1].forEach(s => { for (let i = lo; i <= hi; i += s) push(i); });
+  return out;
+}
+function queueTurn() { if (turnQueued) return; turnQueued = true; queue = queue.concat(passes(0, 60)); pump(); }
+function queueOpen() {                                        // final open frame first
+  if (openQueued) return; openQueued = true;
+  const list = passes(61, LAST, LAST);
+  queue = want > 52 ? list.concat(queue) : queue.concat(list);
+  pump();
+}
+function pump() {
+  while (active < 4 && queue.length) { const i = queue.shift(); if (!state[i] && !stills[i]) load(i, false); }
+}
+function load(i, retried) {
+  state[i] = 1; active++;
+  fetch(src(i)).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => {
+    blobs[i] = b; state[i] = 2; active--;
+    if (Math.abs(i - want) <= WIN) decodeAround();
+    pump();
+  }).catch(() => {
+    active--;
+    if (!retried) { state[i] = 0; load(i, true); } else { state[i] = 3; pump(); }   // missing frames fall back to neighbours
+  });
+}
+const toBitmap = self.createImageBitmap ? b => createImageBitmap(b) : b => new Promise((ok, no) => {
+  const im = new Image(), u = URL.createObjectURL(b);
+  im.onload = () => { URL.revokeObjectURL(u); ok(im); }; im.onerror = no; im.src = u;
+});
+function decodeAround() {
+  for (let i = Math.max(0, want - WIN); i <= Math.min(LAST, want + WIN); i++) {
+    if (state[i] !== 2 || bmps.has(i) || decoding.has(i)) continue;
+    decoding.add(i);
+    toBitmap(blobs[i]).then(b => {
+      decoding.delete(i);
+      if (Math.abs(i - want) > KEEP) { if (b.close) b.close(); return; }
+      bmps.set(i, b); paint();
+    }).catch(() => { decoding.delete(i); state[i] = 3; });
+  }
+  bmps.forEach((b, i) => { if (Math.abs(i - want) > KEEP) { if (b.close) b.close(); bmps.delete(i); } });
+}
+const frame = i => bmps.get(i) || stills[i];
+function nearest(c) {
+  for (let r = 0; r <= LAST; r++) {
+    if (c - r >= 0 && frame(c - r)) return c - r;
+    if (c + r <= LAST && frame(c + r)) return c + r;
+  }
+  return -1;
+}
+function paint() {
+  const i = nearest(want);
+  if (i < 0 || i === drawn) return;
+  ctx.drawImage(frame(i), 0, 0, 760, 760);
+  drawn = i;
+  if (!live) { live = true; root.classList.add('cv'); }
+  if (i >= 76) movePins(i);
+  if (measured) syncCallouts();
+}
+function useStill(img, ids) {
+  const ok = () => { if (img.naturalWidth) { ids.forEach(i => { stills[i] = img; }); if (motion) paint(); } };
+  if (img.complete) ok(); else img.addEventListener('load', ok, { once: true });
+}
+
+/* ============ 2. journey: 0 hero, 1 manifesto pinned, 2 anatomy pinned, 3 exit starts, 4 covered ============ */
+const M = { vh: 0, manTop: 1, anaTop: 2, anaEnd: 3, R: 760, cover: .7, fade: 110, headB: 0, hero: null, man: null, ana: null };
+const TV = .82;                                               // manifesto progress at which the tacos leaves for the anatomy pose
+const pose = { x: 0, y: 0, d: 0 };
+let cur = 0, tgt = 0, raf = 0, lastT = 0, measured = false;
+const last = { tf: '', op: -1, off: null, hf: -1, lit: -1, landed: null, vo: -1, on: null, open: null, away: null, cutc: null, leave: null, shown: 0 };
+
+function fit(el, ref) { const r = el.getBoundingClientRect(), p = ref.getBoundingClientRect(); return { x: r.left - p.left, y: r.top - p.top, d: r.width }; }
+function measure() {
+  if (!motion) return;
+  const sy = scrollY;
+  M.vh = innerHeight;
+  M.manTop = man.getBoundingClientRect().top + sy;
+  // the anatomy pin overlaps the end of the manifesto pin (--ov), so its layout is already in place while the tacos travels
+  M.anaTop = M.manTop + man.offsetHeight - manPin.offsetHeight;
+  M.anaEnd = ana.getBoundingClientRect().top + sy + ana.offsetHeight - anaPin.offsetHeight;
+  M.fade = clamp(M.vh * .14, 84, 130);
+  hero.style.setProperty('--hs', (M.fade * .5).toFixed(0) + 'px');
+  const hr = heroStill.getBoundingClientRect();
+  M.hero = { x: hr.left, y: hr.top + sy, d: hr.width };
+  M.man = fit(manGhost, manPin);
+  M.ana = fit(openStill, anaPin);
+  // snap the open pose so the shelf lines of the pin layer land on whole pixels (top and bottom)
+  const d0 = M.ana.d; M.ana.d = Math.round(.49 * d0) / .49; M.ana.x += (d0 - M.ana.d) / 2;
+  M.ana.y = Math.round(M.ana.y + (d0 - M.ana.d) / 2 + .27 * M.ana.d) - .27 * M.ana.d;
+  M.headB = anaHead.getBoundingClientRect().bottom - anaPin.getBoundingClientRect().top;
+  M.R = M.ana.d;                                             // the rig is 1:1 in the anatomy pose, so leaders and shelves are crisp there
+  rig.style.width = rig.style.height = M.R + 'px';
+  rig.style.setProperty('--k', (M.R / M.ana.d).toFixed(4));
+  // the sheet covers the tacos once its top edge is above the food
+  M.cover = clamp(1 - (M.ana.y + .29 * M.ana.d - 24) / M.vh, .2, 1);
+  measured = true; last.tf = '';
+}
+function target() {
+  const y = scrollY;
+  if (y < M.manTop) return y / M.manTop;
+  if (y < M.anaTop) return 1 + (y - M.manTop) / (M.anaTop - M.manTop);
+  if (y < M.anaEnd) return 2 + (y - M.anaTop) / (M.anaEnd - M.anaTop);
+  return Math.min(4, 3 + (y - M.anaEnd) / M.vh);
+}
+function mix(a, b, t) { pose.x = a.x + (b.x - a.x) * t; pose.y = a.y + (b.y - a.y) * t; pose.d = a.d + (b.d - a.d) * t; }
+function frameFor(J) {
+  if (J <= 1) return J * 10;
+  if (J <= 2) { const m = J - 1; return m < TV ? 10 + 38 * m / TV : 48 + 12 * (m - TV) / (1 - TV); }
+  const a = Math.min(1, J - 2);                                // open sequence, piecewise linear
+  return 60 + (a < .1 ? a * 80 : a < .5 ? 8 + (a - .1) * 45 : a < .82 ? 26 + (a - .5) * 59.375 : 45);
+}
+
+/* ============ 3. render: every write is delta-gated ============ */
+const LIT = [.05, .135, .22, .305, .39, .475, .56];           // manifesto line thresholds (pin progress)
+const CO_AT = [.30, .45, .60, .75], CO_MIN = [76, 82, 88, 90]; // callout thresholds and the first frame each anchor is tracked on
+// anchor tracks, open frames 16..45, percent of the cut window, so every dot rides its ingredient while the halves part
+const TR = [[26.3,36.8,25.8,36.3,25.2,35.7,24.5,34.9,23.9,34.2,23.4,33.6,23.0,33.0,22.7,32.5,22.4,32.1,22.2,31.7,22.0,31.4,21.9,31.1,21.8,30.8,21.7,30.6,21.6,30.3,21.6,30.0,21.6,29.8,21.6,29.5,21.6,29.2,21.6,28.9,21.6,28.7,21.6,28.5,21.6,28.3,21.6,28.2,21.6,28.1,21.6,28.1,21.6,28.1,21.6,28.1,21.6,28.1,21.6,28.2],[51.0,20.4,51.1,20.7,51.2,21.2,51.3,21.7,51.4,22.2,51.6,22.8,51.7,23.3,51.9,23.8,52.0,24.4,52.2,24.9,52.3,25.4,52.4,25.9,52.5,26.3,52.5,26.7,52.5,27.0,52.6,27.3,52.7,27.6,52.7,27.9,52.8,28.1,52.9,28.4,52.9,28.7,53.0,28.9,53.1,29.2,53.1,29.5,53.2,29.8,53.3,30.0,53.3,30.3,53.4,30.5,53.4,30.7,53.4,30.8],[54.0,52.3,54.5,53.6,55.1,54.6,55.7,55.4,56.4,55.9,57.0,56.3,57.7,56.6,58.3,56.9,58.9,57.1,59.4,57.3,59.9,57.5,60.4,57.7,60.9,57.8,61.3,57.9,61.7,58.0,62.1,58.2,62.6,58.3,63.0,58.4,63.4,58.5,63.7,58.6,64.1,58.7,64.4,58.8,64.7,58.8,65.0,58.9,65.2,59.0,65.5,59.0,65.7,59.0,65.9,59.0,66.1,59.0,66.2,58.9],[49.6,49.4,49.5,50.3,49.1,51.3,48.6,52.5,48.0,53.4,47.3,54.1,46.6,54.6,45.9,54.9,45.3,55.3,44.8,55.5,44.3,55.8,43.9,56.1,43.5,56.3,43.2,56.6,42.9,56.9,42.6,57.1,42.3,57.4,42.0,57.5,41.7,57.6,41.5,57.7,41.2,57.7,40.9,57.7,40.7,57.7,40.5,57.7,40.3,57.7,40.2,57.7,40.1,57.7,39.9,57.7,39.8,57.7,39.7,57.8]];
+let pinFrame = -1;
+function movePins(i) {
+  const f = clamp(i - 76, 0, 29);
+  if (f === pinFrame) return; pinFrame = f;
+  for (let n = 0; n < 4; n++) { pinEls[n].style.setProperty('--x', TR[n][f * 2] + '%'); pinEls[n].style.setProperty('--y', TR[n][f * 2 + 1] + '%'); }
+}
+function resetPins() { pinFrame = -1; movePins(LAST); }
+function flag(key, el, cls, v) { if (last[key] !== v) { last[key] = v; el.classList.toggle(cls, v); } }
+
+function syncCallouts() {
+  const a = cur - 2, pinned = cur >= 2 && cur <= 3.004;
+  let mask = 0;
+  for (let n = 0; n < 4; n++) {
+    const was = last.shown >> n & 1;
+    // a callout needs its threshold and a painted frame on which its anchor exists; once on it only leaves by scroll
+    const on = pinned && (was ? a >= CO_AT[n] - .02 : a >= CO_AT[n] && drawn >= CO_MIN[n]);
+    if (on) mask |= 1 << n;
+    if (on !== !!was) { pinEls[n].classList.toggle('on', on); coEls[n].classList.toggle('on', on); }
+  }
+  last.shown = mask;
+}
+
+function render() {
+  const J = cur;
+  // pose
+  let op = 1, off = false;
+  if (J <= 1) mix(M.hero, M.man, io(J));
+  else if (J <= 2) mix(M.man, M.ana, io(clamp((J - 1 - TV) / (1 - TV))));
+  else if (J <= 3) mix(M.ana, M.ana, 0);
+  else {
+    const x = J - 3, e = clamp(x / .7), s = 1 - .04 * e;       // recede under the rising sheet
+    pose.d = M.ana.d * s; pose.x = M.ana.x + M.ana.d * (1 - s) / 2; pose.y = M.ana.y + M.ana.d * (1 - s) / 2;
+    op = 1 - .5 * e; off = x >= M.cover;
+  }
+  const tf = 'translate3d(' + pose.x.toFixed(2) + 'px,' + pose.y.toFixed(2) + 'px,0) scale(' + (pose.d / M.R).toFixed(4) + ')';
+  if (tf !== last.tf) { last.tf = tf; rig.style.transform = tf; }
+  op = Math.round(op * 100) / 100;
+  if (op !== last.op) { last.op = op; stage.style.opacity = op; }
+  flag('off', stage, 'off', off);
+
+  // frame
+  const f = Math.round(frameFor(J));
+  if (f !== want) { want = f; decodeAround(); paint(); }
+  if (booted && J < 3.95) queueTurn();
+  if (booted && J > .5 && J < 3.95) queueOpen();
+
+  // hero: everything below the tacos lets go in the first stretch of scroll, then the dock (or the nav button) takes over
+  const hf = Math.round(clamp(1 - (J * M.manTop - 4) / M.fade) * 50) / 50;
+  if (hf !== last.hf) {
+    last.hf = hf; hero.style.setProperty('--hfade', hf);
+    const gone = hf === 0;
+    if (gone !== fadeGone) { fadeGone = gone; hero.classList.toggle('is-gone', gone); syncDock(); }
+  }
+
+  // manifesto
+  const m = J - 1;
+  flag('landed', verse, 'landed', J >= .985);
+  let lit = 0; if (m > 0) for (let i = 0; i < 7; i++) if (m >= LIT[i]) lit++;
+  if (lit !== last.lit) { last.lit = lit; for (let i = 0; i < 7; i++) lines[i].classList.toggle('lit', i < lit); }
+  const vo = Math.round(clamp(1 - (m - (TV - .04)) / .08) * 50) / 50;   // gone while the tacos has barely started to move
+  if (vo !== last.vo) { last.vo = vo; verse.style.opacity = vo; verse.style.transform = vo < 1 ? 'translate3d(0,' + (-28 * (1 - vo)).toFixed(1) + 'px,0)' : ''; }
+
+  // anatomy
+  const a = J - 2;
+  // the heading waits until the travelling tacos has cleared it, so type never sits on the tacos
+  // (and never while the real scroll position is still above the pin: on a fast scroll back the eased value lags behind it)
+  flag('on', ana, 'is-on', J > 1 + TV && tgt > 1 + TV && J < 3.6 && (J >= 1.995 || pose.y + .262 * pose.d >= M.headB - 4));
+  flag('away', ana, 'is-away', tgt < 1 + TV - .03);            // the pin is about to leave its place: nothing of the heading may ride along
+  flag('open', ana, 'is-open', a > .06);
+  // the cut flashes only on a forward crossing: never on reload, never when coming back up from the sheet
+  const c = a >= .035;
+  if (c !== last.cutc) { rig.classList.toggle('cut', c && last.cutc === false && a < .2); last.cutc = c; }
+  const leave = J > 3.004;
+  if (leave !== last.leave) { last.leave = leave; ana.classList.toggle('is-leaving', leave); pins.classList.toggle('is-leaving', leave); }
+  syncCallouts();
+}
+
+function tick(now) {
+  raf = 0;
+  if (!motion || !measured) return;
+  const dt = Math.min(64, now - lastT || 16.7); lastT = now;
+  tgt = target();
+  const gap = tgt - cur;
+  if (Math.abs(gap) > 1.3 || Math.abs(gap) < .0004) cur = tgt;          // anchor jumps snap, converged loops rest
+  else cur += gap * (1 - Math.pow(1 - .16, dt / 16.67));
+  render();
+  if (cur !== tgt) raf = requestAnimationFrame(tick);
+}
+function wake() { if (!raf && motion) { lastT = performance.now(); raf = requestAnimationFrame(tick); } }
+
+/* ============ 4. motion on and off (reduced motion is live in both directions) ============ */
+function applyMode() {
+  motion = !rmq.matches && !short.matches;
+  root.classList.toggle('motion', motion);
+  if (motion) {
+    rig.appendChild(pins);
+    measure(); cur = tgt = target(); want = -1; render(); wake();
+  } else {
+    cancelAnimationFrame(raf); raf = 0;
+    queue.length = 0; turnQueued = openQueued = false;       // stop fetching frames; motion coming back re-queues what is missing
+    cut.appendChild(pins); resetPins();
+    hero.style.removeProperty('--hfade'); verse.style.opacity = ''; verse.style.transform = '';
+    hero.classList.remove('is-gone'); fadeGone = false;
+    last.hf = last.vo = -1; last.cutc = null;
+    $$('[data-count]').forEach(el => { el.textContent = el.dataset.final; });
+  }
+  setCursor(); syncDock();
+}
+
+/* ============ 5. page furniture ============ */
+// nav hairline, dock, nav button: all from two observers and one scroll flag
+function syncDock() {
+  const on = (motion ? fadeGone : ioGone) && !orderIn;
+  dock.classList.toggle('is-on', on); dock.inert = !on || root.classList.contains('menu-open');
+  nav.classList.toggle('has-cta', on);
+}
+new IntersectionObserver(es => { const e = es[0]; ioGone = !e.isIntersecting && e.boundingClientRect.bottom < 80; syncDock(); }, { rootMargin: '-64px 0px 0px 0px' }).observe(heroCta);
+new IntersectionObserver(es => { const e = es[0]; orderIn = e.isIntersecting || e.boundingClientRect.top < 0; syncDock(); }, { rootMargin: '0px 0px -30% 0px' }).observe(order);
+addEventListener('scroll', () => {
+  const s = scrollY > 8; if (s !== solid) { solid = s; nav.classList.toggle('is-solid', s); }
+  wake();
+}, { passive: true });
+
+// reveals
+const rvIO = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target; rvIO.unobserve(el); el.classList.add('in');
+  setTimeout(() => el.classList.add('done'), 1800);           // retire the stagger delays
+  $$('[data-count]', el).forEach(count);
+}), { threshold: .18, rootMargin: '0px 0px -8% 0px' });
+$$('[data-rv]').forEach(el => rvIO.observe(el));
+
+// counters: the number is in the HTML, this only animates it
+$$('[data-count]').forEach(el => { el.dataset.final = el.textContent; });
+function count(el) {
+  if (!motion) return;
+  const end = +el.dataset.count, dec = +el.dataset.dec || 0, sep = el.dataset.sep || ',', t0 = performance.now();
+  let shown = '';
+  (function step(now) {
+    const t = clamp((now - t0) / 1400), v = end * (1 - Math.pow(1 - t, 4));
+    const s = t >= 1 || !motion ? el.dataset.final : v.toFixed(dec).replace('.', sep);
+    if (s !== shown) { shown = s; el.textContent = s; }
+    if (t < 1 && motion) requestAnimationFrame(step);
+  })(t0);
+}
+
+// ribbon: fill each half past 2560px, then double it for the loop; runs only on screen
+const mq = $('#mq'), mqIn = $('.mq__in', mq), set0 = $('.mq__set', mq);
+(function fill() {
+  const n = Math.max(2, Math.ceil(2600 / Math.max(300, set0.offsetWidth)));
+  for (let i = $$('.mq__set', mq).length; i < n * 2; i++) { const c = set0.cloneNode(true); c.setAttribute('aria-hidden', 'true'); mqIn.appendChild(c); }
+})();
+const gal = $('#galerie'), rows = $$('.gal__row', gal);
+rows.forEach(r => {
+  const t = r.firstElementChild;
+  $$('img', t).forEach(im => { const c = im.cloneNode(); c.alt = ''; c.setAttribute('aria-hidden', 'true'); t.appendChild(c); });
+  t.classList.add('loop');
+});
+// touch gallery: native scroll that also drifts slowly; the loop exists only while the section is on screen
+let galRaf = 0, galHold = 0; const galPos = [0, 0];
+function galStep(now) {
+  galRaf = 0;
+  if (!motion || !coarse.matches || !gal.classList.contains('run')) return;
+  if (now > galHold) rows.forEach((r, i) => {
+    const k = r.firstElementChild.children, half = k[k.length / 2].offsetLeft - k[0].offsetLeft;   // exactly one period
+    if (Math.abs(galPos[i] - r.scrollLeft) > 2) galPos[i] = r.scrollLeft;   // the visitor moved it
+    galPos[i] += i ? -.35 : .35;
+    if (galPos[i] >= half) galPos[i] -= half; else if (galPos[i] < 0) galPos[i] += half;
+    r.scrollLeft = galPos[i];
+  });
+  galRaf = requestAnimationFrame(galStep);
+}
+rows.forEach(r => r.addEventListener('touchstart', () => { galHold = performance.now() + 4000; }, { passive: true }));
+const runIO = new IntersectionObserver(es => es.forEach(e => {
+  e.target.classList.toggle('run', e.isIntersecting);
+  if (e.target === gal && e.isIntersecting && !galRaf) galRaf = requestAnimationFrame(galStep);
+}));
+runIO.observe(mq); runIO.observe(gal);
+// the loops bring photos in sideways, where native lazy loading can react late or not at all: fetch them all once the gallery is near
+const galIO = new IntersectionObserver(es => {
+  if (!es[0].isIntersecting) return;
+  galIO.disconnect(); $$('img', gal).forEach(im => { im.loading = 'eager'; });
+}, { rootMargin: '100% 0px' });
+galIO.observe(gal);
+d.addEventListener('visibilitychange', () => d.body.classList.toggle('paused', d.hidden));
+
+// signatures: counter and hairline on phones, active recipe on desktop
+const rec = $('#rec'), recLi = $$('#rec > li'), sigBar = $('#sigBar'), sigN = $('#sigN');
+let sigRaf = 0, sigIdx = 0, sigP = -1;
+function setRecipe(i) {
+  if (i === sigIdx) return;
+  recLi[sigIdx].classList.remove('is-active'); recLi[i].classList.add('is-active'); sigIdx = i;
+  sigN.textContent = '0' + (i + 1);
+}
+rec.addEventListener('scroll', () => {
+  if (sigRaf) return;
+  sigRaf = requestAnimationFrame(() => {
+    sigRaf = 0;
+    const max = rec.scrollWidth - rec.clientWidth; if (max <= 0) return;
+    const p = Math.round(clamp(rec.scrollLeft / max) * 500) / 500;
+    if (p !== sigP) { sigP = p; sigBar.style.transform = 'translate3d(' + (p * 500).toFixed(1) + '%,0,0)'; }
+    setRecipe(Math.round(p * 5));
+  });
+}, { passive: true });
+const capIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting && innerWidth >= 1000) setRecipe(recLi.indexOf(e.target.parentNode));
+}), { rootMargin: '-46% 0px -46% 0px' });
+recLi.forEach((li, i) => {
+  const cap = $('.rec__cap', li);
+  capIO.observe(cap);
+  cap.addEventListener('focus', () => setRecipe(i));
+  cap.addEventListener('pointerenter', () => { if (fine.matches && innerWidth >= 1000) setRecipe(i); });
+});
+
+// anatomy: a dot (or its label) emphasises one callout
+let focusI = -1;
+function setFocus(i) {
+  focusI = i === focusI ? -1 : i;
+  pinEls.forEach((p, n) => p.classList.toggle('is-focus', n === focusI));
+  coEls.forEach((c, n) => c.classList.toggle('is-focus', n === focusI));
+  pins.classList.toggle('has-focus', focusI >= 0); ana.classList.toggle('has-focus', focusI >= 0);
+}
+pinEls.forEach((p, i) => $('.pin__dot', p).addEventListener('click', () => setFocus(i)));
+coEls.forEach((c, i) => {
+  c.addEventListener('pointerenter', () => { if (fine.matches && focusI !== i) setFocus(i); });
+  c.addEventListener('pointerleave', () => { if (fine.matches && focusI === i) setFocus(i); });
+});
+
+// cursor disc
+const cursor = $('#cur'), curLabel = $('b', cursor);
+let cx = 0, cy = 0, px = 0, py = 0, curRaf = 0, curOn = false, curText = '';
+function curStep() {
+  curRaf = 0;
+  cx += (px - cx) * .22; cy += (py - cy) * .22;
+  if (Math.abs(px - cx) + Math.abs(py - cy) < .2) { cx = px; cy = py; }
+  cursor.style.transform = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0)';
+  if (cx !== px || cy !== py) curRaf = requestAnimationFrame(curStep);
+}
+function onMove(e) {
+  px = e.clientX; py = e.clientY;
+  if (!cursor.classList.contains('is-live')) { cx = px; cy = py; cursor.classList.add('is-live'); }
+  const t = e.target.closest ? e.target.closest('[data-cur]') : null, text = t ? t.dataset.cur : '';
+  if (text !== curText) { curText = text; if (text) curLabel.textContent = text; cursor.classList.toggle('is-big', !!text); }
+  if (!curRaf) curRaf = requestAnimationFrame(curStep);
+}
+function setCursor() {
+  const on = motion && fine.matches;
+  if (on === curOn) return; curOn = on;
+  if (on) addEventListener('pointermove', onMove, { passive: true });
+  else { removeEventListener('pointermove', onMove); cursor.classList.remove('is-live', 'is-big'); curText = ''; }
+}
+d.addEventListener('touchstart', () => {}, { passive: true });   // lets :active show on iOS
+
+/* ============ 6. boot ============ */
+let lw = innerWidth, lh = innerHeight, rz = 0;
+addEventListener('resize', () => {
+  const w = innerWidth, h = innerHeight;
+  if (coarse.matches && w === lw && Math.abs(h - lh) < 180) return;   // URL bar show and hide is not a resize
+  lw = w; lh = h;
+  clearTimeout(rz); rz = setTimeout(() => { measure(); cur = tgt = target(); if (motion) render(); }, 80);
+});
+const onMq = (q, f) => q.addEventListener ? q.addEventListener('change', f) : q.addListener(f);
+onMq(rmq, applyMode); onMq(short, applyMode); onMq(fine, setCursor);
+
+// menu sheet (below 1100px): the page behind goes inert while it is open, Esc closes it, focus returns to the button
+const burger = $('#burger'), menu = $('#menu'), burgerT = $('.burger__t', burger), behind = $$('main, .foot');
+const setMenu = (open, refocus) => {
+  if (open === root.classList.contains('menu-open')) return;
+  root.classList.toggle('menu-open', open);
+  burger.setAttribute('aria-expanded', String(open));
+  burgerT.textContent = open ? 'Fermer' : 'Menu';
+  menu.inert = !open;
+  behind.forEach(el => { el.inert = open; });
+  syncDock();
+  if (open) $('a', menu).focus({ preventScroll: true });
+  else if (refocus) burger.focus({ preventScroll: true });
+};
+menu.inert = true;
+burger.addEventListener('click', () => setMenu(!root.classList.contains('menu-open'), false));
+menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false, false); });
+addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false, true); });
+onMq(matchMedia('(min-width:1100px)'), e => { if (e.matches) setMenu(false, false); });
+
+// order block: the rows and the dock follow the chosen address
+const shops = $$('.pick__tabs input', order), pickAddr = $('.pick__addr', order);
+const pickShop = () => {
+  const r = shops.find(s => s.checked); if (!r) return;
+  $$('a[data-ue]').forEach(a => { a.href = r.dataset.ue; });
+  $$('a[data-je]').forEach(a => { a.href = r.dataset.je; });
+  $$('a[data-cc]', order).forEach(a => { a.hidden = !r.dataset.cc; });
+  pickAddr.textContent = r.dataset.addr;
+};
+shops.forEach(r => r.addEventListener('change', pickShop));
+addEventListener('pageshow', e => { if (e.persisted) setMenu(false, false); pickShop(); });   // back button: a closed sheet, and rows that match the restored choice
+pickShop();
+
+heroStill.addEventListener('error', () => { heroStill.style.visibility = 'hidden'; });
+useStill(heroStill, [0, 60]);
+useStill(openStill, [LAST]);
+applyMode();
+const settle = () => { measure(); if (motion) { cur = tgt = target(); render(); } };
+if (d.fonts && d.fonts.ready) d.fonts.ready.then(settle);
+addEventListener('load', settle);
+
+// loader gate: fonts ready and the first frame decoded, 400ms floor; the hard cap lives in the head script
+const t0 = performance.now();
+const gate = Promise.all([d.fonts ? d.fonts.ready : 0, heroStill.decode ? heroStill.decode().catch(() => {}) : 0]);
+Promise.race([gate, new Promise(r => setTimeout(r, 2500))]).then(() => {
+  setTimeout(() => { booted = true; if (motion && measured) render(); root.classList.remove('loading'); }, Math.max(0, 400 - (performance.now() - t0)));
+});
+})();
+</script>
+</body>
+</html>
